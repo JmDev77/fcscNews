@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T01:31:08.234483+09:00",
+  "fetched_at": "2026-11-29T02:01:19.251914+09:00",
   "count": 500,
   "articles": [
     {
@@ -18,6 +18,23 @@
       "tagCls": "tag-blue",
       "lang": "en",
       "crawl": "불안정"
+    },
+    {
+      "id": "16cff2953ae4",
+      "title": "GS, 동해 AI 데이터센터 착공…2.4GW·최대 120조원 규모",
+      "desc": "준공 이후에도 서버·네트워크·보안·시설관리 분야에서 지역 인재를 우선 채용할 방침이다. 강원도는 준공 이후 직간접 운영 인력이 수백 명에서 1000여 명에 이를 것으로 전망했다. 강원대·한림대·가톨릭관동대 등...",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327888",
+      "date": "11.29.",
+      "datetime": "11.29. 01:50",
+      "rawDate": "2026-11-29T01:50:00+09:00",
+      "source": "pointdaily",
+      "sourceGroup": "pointdaily",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "AI 보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "792355e2b591",
@@ -953,23 +970,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "2525315958a1",
-      "title": "[비즈 인사이트] 아시아 최대 동해 GS AI데이터센터 첫 삽…최대 120조원...",
-      "desc": "준공 이후 운영 단계에서는 서버·네트워크·보안·시설관리 등을 담당할 직간접 인력이 약 1천명에 이를 것으로 전망했다. 건설 과정에서 필요한 기능직과 경비·미화 인력의 일정 비율을 지역 주민으로 채용하고...",
-      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=8953",
-      "date": "11.28.",
-      "datetime": "11.28. 20:29",
-      "rawDate": "2026-11-28T20:29:00+09:00",
-      "source": "moneystorm",
-      "sourceGroup": "moneystorm",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
     },
     {
       "id": "bd6119888bba",
@@ -2362,23 +2362,6 @@
       "region": "국내",
       "tag": "해킹/침해",
       "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "2a2ec567170a",
-      "title": "GS의 초대형 AI 인프라 승부수…최대 120조원 규모",
-      "desc": "준공 이후에도 서버·네트워크·보안·시설관리 등 운영 분야에서 지역 인력과 전문가를 우선 채용한다는 구상이다. 데이터센터 준공 이후 직·간접 운영 인력 규모가 수백명에서 최대 1000여명에 이를 것으로 전망하는...",
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888269",
-      "date": "11.28.",
-      "datetime": "11.28. 15:36",
-      "rawDate": "2026-11-28T15:36:00+09:00",
-      "source": "한스경제",
-      "sourceGroup": "한스경제",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
     },
@@ -8495,6 +8478,23 @@
       "rawDate": "2026-11-27T18:22:00+09:00",
       "source": "디지털데일리",
       "sourceGroup": "디지털데일리",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "91586bfd2cc5",
+      "title": "웹게이트 불꽃감지 카메라, 국방부 ‘우수 상용품 시범사용 적합제품’ 지정",
+      "desc": "통합 영상보안 솔루션 전문기업 웹게이트(대표 김상석)는 자사 CCTV 일체형 불꽃감지 카메라가 국방부 ‘우수 상용품 시범사용 적합제품’으로 지정됐다고 24일 밝혔다.웹게이트는 2023년 시범사용을 위해 이 제품을 육군에 납품했다. 이후 올해까지 실제 군 현장에서 시범사용과 운용적합성 평가를 거쳐 군 운용에 적합한 제품으로 인정받았다.우수 상용품 시범사용 제도는 민간 우수 기술과 제품을 군에 도입하기 위해 상용품을 소량 구매하고 실제 군 현장에서 운용적합성을 평가하는 제도다. 적합 판정을 받은 제품엔 국방부 장관 명의 지정서가 수여되",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147584",
+      "date": "11.27.",
+      "datetime": "11.27. 18:00",
+      "rawDate": "2026-11-27T18:00:00+09:00",
+      "source": "보안뉴스",
+      "sourceGroup": "보안뉴스",
       "channel": "자체개발",
       "region": "국내",
       "tag": "보안",
