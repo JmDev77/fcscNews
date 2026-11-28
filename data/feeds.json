@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T02:31:12.576323+09:00",
+  "fetched_at": "2026-11-29T03:01:21.150476+09:00",
   "count": 500,
   "articles": [
     {
@@ -18,6 +18,40 @@
       "tagCls": "tag-blue",
       "lang": "en",
       "crawl": "불안정"
+    },
+    {
+      "id": "5e49bf58d9f3",
+      "title": "강북구·서울사이버대, 어린이 무료 발레교실 운영",
+      "desc": "서울사이버대학교와 서울 강북구가 지역 어린이들에게 무료 발레교육을 제공하기 위해 협력한다. 서울사이버대와 강북구는 오는 12월 1일 교내 강수진 발레스튜디오에서 ‘발레리나 강수진과 함께하는 강북구...",
+      "url": "https://www.naeil.com/news/read/610424?ref=naver",
+      "date": "11.29.",
+      "datetime": "11.29. 03:00",
+      "rawDate": "2026-11-29T03:00:00+09:00",
+      "source": "내일신문",
+      "sourceGroup": "내일신문",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "c1a74ec3b4ea",
+      "title": "추수감사절 에어비앤비 10대 생일파티서 총격…1명 사망·6명 부상",
+      "desc": "보안관실은 16살 소녀가 생일파티를 열기 위해 다른 성인에게 부탁해 에어비앤비 숙소를 예약한 것으로... 보안관실은 파티에 참석한 18살 오럴 워커 주니어가 먼저 총격을 가했고, 현장에 있던 다른 참석자가 대응 사격을...",
+      "url": "https://www.radiokorea.com/news/article.php?uid=511001",
+      "date": "11.29.",
+      "datetime": "11.29. 02:40",
+      "rawDate": "2026-11-29T02:40:00+09:00",
+      "source": "radiokorea",
+      "sourceGroup": "radiokorea",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "85e612c3c1e2",
@@ -8465,40 +8499,6 @@
       "region": "국내",
       "tag": "정책/제도",
       "tagCls": "tag-green",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "57f3629ee5e6",
-      "title": "과기공제회 뚫렸다… 회원 21만명 정보 통째로 해킹",
-      "desc": "과학기술정보통신부 산하 과학기술인공제회가 해킹 공격을 받아 회원 약 21만명의 개인정보가 외부로 빠져나간 것으로 확인됐다. 현 회원 전체는 물론 이미 탈퇴한 과거 가입자의 정보까지 대상에 포함됐다. 공제회는...",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3452778",
-      "date": "11.27.",
-      "datetime": "11.27. 18:22",
-      "rawDate": "2026-11-27T18:22:00+09:00",
-      "source": "천지일보",
-      "sourceGroup": "천지일보",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "59ec7036f83e",
-      "title": "[기획] 저축은행 해킹, 하반기 13만건…대책 없나",
-      "desc": "금융회사가 해킹 사고에 직면하면 과징금을 부과하는 내용이다. 해킹 등 개인정보를 유출하거나 이용자에게 심각한 피해를 주는 사고가 발생하면 전체 매출액 대비 최대 3%의 과징금을 부과하는 게 핵심이다. 해당...",
-      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=668964",
-      "date": "11.27.",
-      "datetime": "11.27. 18:22",
-      "rawDate": "2026-11-27T18:22:00+09:00",
-      "source": "kfenews",
-      "sourceGroup": "kfenews",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
     }
