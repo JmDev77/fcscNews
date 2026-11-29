@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T02:01:18.597435+09:00",
+  "fetched_at": "2026-11-30T02:31:08.431920+09:00",
   "count": 500,
   "articles": [
     {
@@ -52,6 +52,23 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "f8ff4dc7cf8c",
+      "title": "사이버 안보는 인재 싸움… 세계 각국 ‘화이트해커’ 육성 경쟁",
+      "desc": "유럽은 각국 해킹 경진대회를 범유럽 대회와 연계해 시너지를 내고 있다. 유럽연합 사이버보안청(ENISA)이... 북한은 대북 제재, 수해 등으로 경제난이 심화하자, 돈벌이 수단으로 해킹에 눈을 돌렸다. 전국에서 선발한...",
+      "url": "https://www.kmib.co.kr/article/20261130500015",
+      "date": "11.30.",
+      "datetime": "11.30. 02:06",
+      "rawDate": "2026-11-30T02:06:00+09:00",
+      "source": "kmib",
+      "sourceGroup": "kmib",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "6b6fcf86c27e",
@@ -8484,23 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "미측정"
-    },
-    {
-      "id": "ba2e5811223e",
-      "title": "비트코인 6만달러 바닥인데…'20만달러' 낙관론 쏟아지는 이유",
-      "desc": "손 전략가는 유동성이 낮은 주말에 거래소 해킹이 겹치면서 스테이블코인 자금이 빠져나간 일시적 충격으로 해석했다. 펀더멘털은 변하지 않았다는 입장이다. 기술적 분석도 낙관론을 거든다. 손 전략가가 근거로 든...",
-      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719007",
-      "date": "11.29.",
-      "datetime": "11.29. 06:26",
-      "rawDate": "2026-11-29T06:26:00+09:00",
-      "source": "디지털투데이",
-      "sourceGroup": "디지털투데이",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
     }
   ]
 }
