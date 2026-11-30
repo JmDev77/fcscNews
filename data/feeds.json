@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T02:31:11.923687+09:00",
+  "fetched_at": "2026-12-01T03:01:21.662410+09:00",
   "count": 500,
   "articles": [
     {
@@ -71,6 +71,23 @@
       "crawl": "지원"
     },
     {
+      "id": "92e3b8596fb3",
+      "title": "'사우디 vs 예멘 후티' 충돌 격화",
+      "desc": "사진제공/AFP통신 2026년 11월 30일, 2014년부터 후티 반군이 장악하고 있는 예멘 수도 사나에서 열린 사우디아라비아 주도의 군사 개입에 반대하는 시위에서 보안요원이 경계를 서고 있다. 이란의 지원을 받는 후티...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3768103",
+      "date": "12.1.",
+      "datetime": "12.1. 02:56",
+      "rawDate": "2026-12-01T02:56:00+09:00",
+      "source": "국제뉴스",
+      "sourceGroup": "국제뉴스",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
       "id": "23e37f7d061a",
       "title": "[이슈 분석] RSA-2048 해독설에 글로벌 암호학계 긴장…국내 전문가들 “국가 양자보안 전략 서둘러야”",
       "desc": "인공지능(AI)이 현대 인터넷 보안의 근간을 이루는 RSA-2048 암호체계를 해독했다는 소문이 확산하면서 글로벌 암호학계와 사이버보안 업계가 관련 연구 동향에 촉각을 곤두세우고 있다. 세계 정상급 암호학자 21명이 암호분석 연구 성과를 검토하고 암호체계가 무력화될 경우의 대응 방안을 자문하기 위한 공동 대응 조직을 구성한 사실까지 확인되면서 관심이 높아지고 있다.11월 30일 오후 기준 AI가 RSA-2048을 해독했다는 사실을 입증할 연구 논문이나 재현 가능한 실험 결과, AI 개발사의 공식 발표는 확인되지 않았다. 암호학자들의",
@@ -86,6 +103,23 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "a7d7c4ae48d8",
+      "title": "스토킹 처벌받고도 학교 접근…&quot;전직 세종교육청 공무원, 중학교서 흉기...",
+      "desc": "세교노는 피해 교직원에 대한 치료비 전액 지원과 심리치료, 방문객 사전 예약제 의무화, 보안 전담 인력 확충, 비상벨과 안전 가림막 설치, 경찰과 연계한 긴급 대응체계 구축 등을 요구했다. 아울러 안전대책 수립 과정에...",
+      "url": "https://www.tournews21.com/news/articleView.html?idxno=149598",
+      "date": "12.1.",
+      "datetime": "12.1. 02:36",
+      "rawDate": "2026-12-01T02:36:00+09:00",
+      "source": "tournews21",
+      "sourceGroup": "tournews21",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "748e91f603a2",
@@ -272,6 +306,23 @@
       "tag": "보안",
       "tagCls": "tag-blue",
       "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "d93dac41f396",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "desc": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today.\n\nA typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "date": "12.1.",
+      "datetime": "12.1. 01:38",
+      "rawDate": "2026-12-01T01:38:52+09:00",
+      "source": "TheHackerNews",
+      "sourceGroup": "TheHackerNews",
+      "channel": "자체개발",
+      "region": "해외",
+      "tag": "AI 보안",
+      "tagCls": "tag-blue",
+      "lang": "en",
       "crawl": "지원"
     },
     {
@@ -8450,57 +8501,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "미측정"
-    },
-    {
-      "id": "5a6f8f1220ae",
-      "title": "인천시 미추홀구 하나운행과 구금고 업무 취급 약정 체결",
-      "desc": "구는 금고 변경에 따른 행정 공백과 구민 불편을 최소화하기 위해 기존 금고은행과 하나은행 간 인수인계를 진행하고, 공금계좌 이관과 전산시스템 연계, 보안체계 구축 등 사전 준비에 나설 계획이다. 김정식 구청장은...",
-      "url": "https://www.kgnews.co.kr/news/article.html?no=921726",
-      "date": "11.30.",
-      "datetime": "11.30. 15:50",
-      "rawDate": "2026-11-30T15:50:00+09:00",
-      "source": "kgnews",
-      "sourceGroup": "kgnews",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "eb6a4d4d360a",
-      "title": "젠슨 황 빠진 GTC 성공할까…AI 미래·기술 주도권 시험대",
-      "desc": "올해 GTC의 주요 화두는 AI 인프라와 보안, 피지컬 AI, 오픈 웨이트 모델(개방형 가중치 모델), AI 에이전트... 크라우드스트라이크와 허깅페이스 등 외부 기업 경영진도 참여해 AI 보안과 오픈소스 생태계 등을 논의한다....",
-      "url": "https://www.newsis.com/view/NISX20261130_0003888884",
-      "date": "11.30.",
-      "datetime": "11.30. 15:49",
-      "rawDate": "2026-11-30T15:49:00+09:00",
-      "source": "뉴시스",
-      "sourceGroup": "뉴시스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미지원"
-    },
-    {
-      "id": "053747d0c342",
-      "title": "포티넷코리아, 지역 이웃에 급식 봉사",
-      "desc": "2023년부터 해마다 서울아이티고등학교 학생들에게 사이버보안 멘토링을 제공해 왔으며, 올해 6월에는 지능형사이버보안과 재학생을 사무실로 초청해 실습 중심의 멘토링을 운영했다.",
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888597",
-      "date": "11.30.",
-      "datetime": "11.30. 15:48",
-      "rawDate": "2026-11-30T15:48:00+09:00",
-      "source": "한스경제",
-      "sourceGroup": "한스경제",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
     }
   ]
 }
