@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T02:01:25.643921+09:00",
+  "fetched_at": "2026-12-06T02:31:07.996608+09:00",
   "count": 500,
   "articles": [
     {
@@ -103,6 +103,23 @@
       "tagCls": "tag-green",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "d0bb80844b0a",
+      "title": "영국 MI6 수장 &quot;AI, 잠재적으로 재앙적 위험&quot;…대규모 사이버 혼란 경고",
+      "desc": "사이버 보안 지침을 따르라고 당부했다. 그는 MI6가 국가와 비국가 행위자에 의한 AI의 활용과 악용 양상을... 암호화 기술은 온라인 금융거래와 민감한 정부 정보, 주요 기반시설을 보호하는 데 쓰이는 보안 체계의...",
+      "url": "https://www.newsis.com/view/NISX20261206_0003897227",
+      "date": "12.6.",
+      "datetime": "12.6. 02:24",
+      "rawDate": "2026-12-06T02:24:00+09:00",
+      "source": "뉴시스",
+      "sourceGroup": "뉴시스",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "AI 보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미지원"
     },
     {
       "id": "b77a2c688e70",
@@ -409,23 +426,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "cdd43c403623",
-      "title": "영국 MI6 국장 “AI 악용될 위험 실재…광범위한 사이버 혼란 대비해야...",
-      "desc": "광범위한 사이버 혼란의 시기에 대비해야 한다고 경고했습니다. AP 통신과 BBC 방송에 따르면 메트러웰리... 광범위하고 복잡한 사이버 혼란의 시기가 다가온다고 예상해야 한다\"고 말했습니다. 그는 \"많은 파트너와 함께...",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731112&ref=A",
-      "date": "12.6.",
-      "datetime": "12.6. 00:43",
-      "rawDate": "2026-12-06T00:43:00+09:00",
-      "source": "KBS",
-      "sourceGroup": "KBS",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "불안정"
     },
     {
       "id": "01864d8f058c",
