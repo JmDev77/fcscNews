@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T02:31:10.581393+09:00",
+  "fetched_at": "2026-12-07T03:01:12.159302+09:00",
   "count": 500,
   "articles": [
     {
@@ -18,6 +18,23 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "0b2134aa8c61",
+      "title": "LA서 도난당한 반려견 2마리에 현상금 1만 달러 내걸려",
+      "desc": "사건을 조사 중인 사설 탐정업체는 범행 장면과 용의자들의 모습이 담긴 보안카메라 영상을 확보했으며, 사건 당일 주변에 있었던 운전자들에게 블랙박스나 테슬라 차량의 녹화 영상을 확인해 달라고 요청했다. 야치는...",
+      "url": "https://www.radiokorea.com/news/article.php?uid=511761",
+      "date": "12.7.",
+      "datetime": "12.7. 02:56",
+      "rawDate": "2026-12-07T02:56:00+09:00",
+      "source": "radiokorea",
+      "sourceGroup": "radiokorea",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "f68e5881423b",
@@ -8478,23 +8495,6 @@
       "rawDate": "2026-12-06T09:29:00+09:00",
       "source": "엑스포츠뉴스",
       "sourceGroup": "엑스포츠뉴스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "97564efb0206",
-      "title": "&quot;암호화 뚫린다&quot; 공포 확산…양자컴퓨터 쇼크 덮친 가상화폐",
-      "desc": "최근 미국 국가안보국(NSA) 등이 기업들에 보안 수준을 높여 양자내성암호(PQC)로 조속히 전환할 것을 촉구한 데 이어 주요 빅테크 기업들이 이에 동조하고 코인베이스 등 대형 거래소까지 보안 '적색경보'를 선포하면서...",
-      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734035",
-      "date": "12.6.",
-      "datetime": "12.6. 09:26",
-      "rawDate": "2026-12-06T09:26:00+09:00",
-      "source": "EBN",
-      "sourceGroup": "EBN",
       "channel": "자체개발",
       "region": "국내",
       "tag": "보안",
