@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T02:31:11.508624+09:00",
+  "fetched_at": "2026-12-08T03:01:10.876751+09:00",
   "count": 500,
   "articles": [
     {
@@ -241,6 +241,23 @@
       "crawl": "지원"
     },
     {
+      "id": "3d0d2271b975",
+      "title": "12월7일 모닝뉴스 헤드라인",
+      "desc": "AI 기술이 급격히 발전하면서 사이버 재난에 대비해야 한다는 전문가의 경고가 나왔다. 사이버 테러가 발생하면 도시의 기반시설이 멈출수있다며 비상용 음식과 의약품 등을 갖춰놓는 등 자연재해에 대비하듯 준비해아...",
+      "url": "https://www.radiokorea.com/news/article.php?uid=511866",
+      "date": "12.8.",
+      "datetime": "12.8. 03:00",
+      "rawDate": "2026-12-08T03:00:00+09:00",
+      "source": "radiokorea",
+      "sourceGroup": "radiokorea",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "AI 보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미측정"
+    },
+    {
       "id": "cdb9f70ea9ea",
       "title": "서울행정법원, 이상중 前 KISA 원장 해임처분 집행정지 인용",
       "desc": "법원이 이상중 전 한국인터넷진흥원(KISA) 원장의 해임 처분 효력을 임시 정지했다. 해임 40일 만에 원장 지위를 회복하면서 내년 1월 만료되는 잔여 임기를 소화할 가능성이 커졌다.서울행정법원 행정13부는 7일 이상중 원장이 낸 해임처분 집행정지 신청을 인용했다. 이에 따라 지난 10월 28일 내려진 해임 효력은 본안소송 판결 선고일로부터 30일이 되는 날까지 멈춘다. 재판부는 해임이 집행되면 회복하기 어려운 손해가 우려되고 이를 막을 긴급한 필요성이 소명된다고 판단했다.이번 결정으로 류재철 충남대 교수의 원장 직무대행 체제도 조",
@@ -256,6 +273,23 @@
       "tagCls": "tag-green",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "60d831cd3224",
+      "title": "美 셧다운 ‘초읽기’… 이란전 예산 갈등에 연말 대혼란 우려",
+      "desc": "셧다운이 현실화해 장기화할 경우 연말 여행 성수기를 앞두고 공항 보안검색과 항공편 운항, 연방정부 행정 서비스에 차질이 빚어질 수 있다. 트럼프 2기 행정부 출범 이후 부분 셧다운을 포함해 연방정부 업무 중단...",
+      "url": "https://www.radiokorea.com/news/article.php?uid=511858",
+      "date": "12.8.",
+      "datetime": "12.8. 02:50",
+      "rawDate": "2026-12-08T02:50:00+09:00",
+      "source": "radiokorea",
+      "sourceGroup": "radiokorea",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "가용성",
+      "tagCls": "tag-orange",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "689b456eb6d6",
@@ -8467,40 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "ed97cb9c8c83",
-      "title": "부산정보산업진흥원 'Cloud Connect 2026' 성료",
-      "desc": "행사는 개회사를 시작으로 베스핀글로벌 김재영 팀장이 'AI 시대의 클라우드 보안: 스타트업과 중소기업을 위한 실무 대응 방안'을, 클루커스 위종욱 팀장이 'AI 시대의 멀티클라우드 운영과 데이터 보안 아키텍처'를...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3774821",
-      "date": "12.7.",
-      "datetime": "12.7. 17:26",
-      "rawDate": "2026-12-07T17:26:00+09:00",
-      "source": "국제뉴스",
-      "sourceGroup": "국제뉴스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "5f1c4101e022",
-      "title": "세종 중학교 흉기 피습에 학교 안전 비상…강원 학교보안관 예산은 17% ...",
-      "desc": "학교보안관 운영 예산을 감액해 학생 안전 공백에 대한 우려가 제기됐다. 정연철(삼척) 도의원은 7일 도의회 예산결산특별위원회의 도교육청 예산안 심사에서 학교보안관 인력 감축 문제를 지적하며 학생 보호인력...",
-      "url": "https://www.kado.net/news/articleView.html?idxno=2089750",
-      "date": "12.7.",
-      "datetime": "12.7. 17:26",
-      "rawDate": "2026-12-07T17:26:00+09:00",
-      "source": "kado",
-      "sourceGroup": "kado",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
     }
   ]
 }
