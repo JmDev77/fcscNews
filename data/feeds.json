@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T02:01:26.155999+09:00",
+  "fetched_at": "2026-12-08T02:31:11.508624+09:00",
   "count": 500,
   "articles": [
     {
@@ -275,6 +275,23 @@
       "crawl": "지원"
     },
     {
+      "id": "5e59bbf70d3c",
+      "title": "'제3회 대한민국 인공지능 혁신대상' 시상식 성료",
+      "desc": "안종배 조직위원장(국제미래학회 회장·대한민국 인공지능포럼 회장)은 \"AI 안경을 이용한 시험 부정과 AI를 악용한 해킹 등 잘못된 사용이 늘어나는 지금, 대한민국이 세계에 보여줘야 할 것은 우리 AI 기술로 사람의...",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49992",
+      "date": "12.8.",
+      "datetime": "12.8. 02:24",
+      "rawDate": "2026-12-08T02:24:00+09:00",
+      "source": "irobotnews",
+      "sourceGroup": "irobotnews",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미측정"
+    },
+    {
       "id": "326edaf1e10f",
       "title": "‘화이트해커 총동문회’ 공식 출범... ‘화이트햇 송년의 밤’ 개최",
       "desc": "차세대 보안을 책임질 화이트해커들이 모여 한 해를 돌아보는 행사를 가졌다. 인공지능(AI)을 악용한 침해 사고가 잇달아 발생하는 가운데, 해킹 징후를 사전 포착하고 조치할 수 있도록 지원하는 화이트해커들은 지속적으로 한국 보안의 미래를 지켜 나간다는 각오다. 한국인터넷진흥원(KISA)은 7일 서울 송파구 시그니엘 그랜드볼룸에서 ‘2026 화이트햇 송년의 밤’을 개최했다. 행사에선 ‘화이트해커 총동문회’의 공식 출범을 알리는 출범식이 열렸다. BoB 운영 기관이 이관된 만큼 기존 BoB 총동문회에서 화이트해커 총동문회로 새출발을 알리",
@@ -290,6 +307,40 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "03f37dddf114",
+      "title": "AI 개발자들조차 우려…자산 분산과 필수품 대비 필요성 제기",
+      "desc": "그는 \"모든 돈이 한 곳에 묶여 있다면 그곳이 해킹당할 수 있다\"며 자산이 보호되더라도 며칠이나 몇 주 동안... 카밀로는 미국도 사이버 공격과 해킹, 바이러스 위협에서 다른 지역보다 더 안전한지 확신할 수 없다고...",
+      "url": "https://www.tokenpost.kr/news/cryptocurrency/450930",
+      "date": "12.8.",
+      "datetime": "12.8. 02:18",
+      "rawDate": "2026-12-08T02:18:00+09:00",
+      "source": "토큰포스트",
+      "sourceGroup": "토큰포스트",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "a6f36999723a",
+      "title": "라온, 원해커·원태그 확인서 획득… 에이전틱AI 보안시장 공략 '탄력'",
+      "desc": "AI 보안·인증 플랫폼기업 라온시큐어(042510)가 AI 모의해킹 솔루션 '원해커(OneHacker)'와 AI 데이터 라벨러... 모의해킹 솔루션이다. '데프콘 CTF'를 비롯한 세계 유수의 해킹방어대회에서 실력을 입증한 화이트해커들의...",
+      "url": "http://www.newsbrite.net/news/articleView.html?idxno=201990",
+      "date": "12.8.",
+      "datetime": "12.8. 02:14",
+      "rawDate": "2026-12-08T02:14:00+09:00",
+      "source": "newsbrite",
+      "sourceGroup": "newsbrite",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "0313651431cd",
@@ -309,6 +360,23 @@
       "crawl": "지원"
     },
     {
+      "id": "53174206bf4b",
+      "title": "원UI 9 설치 후 느려진 갤럭시, 24~48시간 기다려라…S26 울트라는 초기...",
+      "desc": "빠른 설정 패널 맞춤 설정과 실시간 보안 경고도 들어갔다. 다만 일부 사용자는 이런 기능 추가와 함께 기기 속도가 느려졌다고 느낀다.이런 일은 드물지 않다. 시스템이 앱을 다시 최적화하고 내부 캐시(임시 저장...",
+      "url": "https://www.wikitree.co.kr/articles/1181198",
+      "date": "12.8.",
+      "datetime": "12.8. 02:08",
+      "rawDate": "2026-12-08T02:08:00+09:00",
+      "source": "위키트리",
+      "sourceGroup": "위키트리",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
       "id": "fce61f0ce99f",
       "title": "LF몰, 외부 비인가 접근으로 개인정보 유출",
       "desc": "온라인 쇼핑몰 LF몰에서 해킹으로 인한 회원 개인정보 유출 사고가 발생했다. LF몰은 4일 외부 비인가자가 개인정보 처리 시스템에 접근한 것을 확인했다고 7일 공지했다. 이에 따라 아이디와 암호화된 비밀번호, 이름, 생년월일, 휴대폰 번호, 성별, 이메일 주소 등 고객 개인정보가 유출됐다. 고객 약 15만3000명의 정보가 유출된 것으로 알려졌다. 사고는 4일 오후 2시경 발생했다. LF몰은 사고 인지 후 즉시 비인가 접근 경로를 차단하는 등 긴급 보안 조치를 하고, 개인정보보호위원회와 한국인터넷진흥원(KISA) 등 관계 당국에 신",
@@ -322,6 +390,23 @@
       "region": "국내",
       "tag": "해킹/침해",
       "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "bd945be8a6cf",
+      "title": "인터넷서 산 열쇠로 손쉽게 ‘철컥’…달리는 지하철 운전실 뚫은 중학...",
+      "desc": "온라인에서 쉽게 구할 수 있는 열쇠로 운전실에 접근할 수 있다는 점에서 도시철도 보안에 허점이... 부산교통공사는 재발 방지를 위해 보안 강화 대책을 마련했다. 운전실 무단 출입이 발생하면 이를 즉시 알릴 수 있는...",
+      "url": "https://www.sedaily.com/article/20123836?ref=naver",
+      "date": "12.8.",
+      "datetime": "12.8. 02:01",
+      "rawDate": "2026-12-08T02:01:00+09:00",
+      "source": "서울경제",
+      "sourceGroup": "서울경제",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
     },
@@ -494,23 +579,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "미측정"
-    },
-    {
-      "id": "f9bad9d5415e",
-      "title": "라온시큐어, 원해커·원태그 '인공지능 제품·서비스 확인서' 획득",
-      "desc": "라온시큐어가 자사의 AI 모의해킹 솔루션 원해커(OneHacker)와 AI 데이터 라벨러 솔루션 원태그(OneTag)에 대해 한국인공지능·소프트웨어산업협회(KOSA)의 인공지능 제품·서비스 확인서를 각각 획득했다고 7일 밝혔다.인공지능 제품·서비스 확인제도는 KOSA가 인공지능기본법에 근거해 제품과 서비스에 AI 기술이 실질적으로 적용됐는지를 검증하는 제도다. 심사는 AI의 학습·추론 특성과 제품의 핵심 기능에 대한 기여도를 종합 평가해 확인서를 발급한다.원해커는 라온시큐어 화이트해커들이 쌓은 공격·방어 노하우와 보안연구소의 개발",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210037",
-      "date": "12.8.",
-      "datetime": "12.8. 01:09",
-      "rawDate": "2026-12-08T01:09:27+09:00",
-      "source": "데일리시큐",
-      "sourceGroup": "데일리시큐",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
     },
     {
       "id": "6a46d024dab3",
@@ -8433,74 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "미측정"
-    },
-    {
-      "id": "6b4df576553c",
-      "title": "청주대 디지털보안학과, SQF 교육과정 인정",
-      "desc": "디지털보안학과가 고용노동부와 한국산업인력공단이 추진하는 '2026년 산업별역량체계(SQF) 기반 대학교육과정 인정 사업'에서 정보보호 분야 교육과정의 우수성을 인정받았다고 7일 밝혔다. 청주대 디지털보안학과...",
-      "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116087",
-      "date": "12.7.",
-      "datetime": "12.7. 17:24",
-      "rawDate": "2026-12-07T17:24:00+09:00",
-      "source": "ccdn",
-      "sourceGroup": "ccdn",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "fbaf4724e6eb",
-      "title": "교원 3단체 &quot;학교 안전대책, 인력·예산 구체화하고 관리 책임 명확히 해...",
-      "desc": "교사노조와 전교조는 전문 보안인력 배치와 외부인 출입 통제·퇴거 명령의 법적 근거 마련을 긍정적으로 평가했다. 교총도 학교별 보안 위험도 전수조사는 긍정적으로 봤지만, 근본적인 안전대책으로는 미흡하다고...",
-      "url": "https://www.news1.kr/society/education/6378696",
-      "date": "12.7.",
-      "datetime": "12.7. 17:24",
-      "rawDate": "2026-12-07T17:24:00+09:00",
-      "source": "뉴스1",
-      "sourceGroup": "뉴스1",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "정책/제도",
-      "tagCls": "tag-green",
-      "lang": "ko",
-      "crawl": "미지원"
-    },
-    {
-      "id": "6651dfadc90f",
-      "title": "전교조 인천지부 &quot;학교 안전 정책 재검토·스토킹 처벌 강화&quot; 촉구",
-      "desc": "구체적으로 ▲학교별 시설 구조·운영 여건 고려한 물리적 출입통제 시스템 구축 ▲전문성 갖춘 보안인력 확충 ▲보안 취약 시간대 안전관리 강화 ▲경찰과 상시 공조체계 마련 등 범죄 예방부터 긴급 대응까지 아우르는...",
-      "url": "https://www.incheontoday.com/news/articleView.html?idxno=327395",
-      "date": "12.7.",
-      "datetime": "12.7. 17:24",
-      "rawDate": "2026-12-07T17:24:00+09:00",
-      "source": "incheontoday",
-      "sourceGroup": "incheontoday",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "정책/제도",
-      "tagCls": "tag-green",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "f8eba2e392c1",
-      "title": "배터리 멈춘 사이버 공격…반도체 셧다운 땐 글로벌 IT 공급망 흔들",
-      "desc": "황석진 동국대 국제정보보호대학원 교수는 “반도체 역시 언제든 사이버 공격을 받을 수 있다”며 “해킹... 업계 관계자는 “상황을 예의주시하고 있다”며 “기업 공격형 해킹이 계속 들어오기에 보안점검도...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03614566645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "date": "12.7.",
-      "datetime": "12.7. 17:23",
-      "rawDate": "2026-12-07T17:23:00+09:00",
-      "source": "이데일리",
-      "sourceGroup": "이데일리",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
     }
   ]
 }
