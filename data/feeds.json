@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T01:01:12.589260+09:00",
+  "fetched_at": "2026-12-08T01:31:07.813558+09:00",
   "count": 500,
   "articles": [
     {
@@ -360,6 +360,23 @@
       "crawl": "지원"
     },
     {
+      "id": "0fc9ad4989c0",
+      "title": "양자컴퓨터 공포에 비트코인 급락…보안 강화와 사토시 물량 동결 논쟁",
+      "desc": "보안 강화를 위한 작업이 시작된 가운데 창시자 사토시 나카모토의 비트코인을 동결할지를 놓고 재산권... 그는 보안 논쟁과 함께 오래된 비트코인을 더 안전한 주소로 옮기는 움직임도 나타났다고 전했다. 한 비트코인...",
+      "url": "https://www.tokenpost.kr/news/cryptocurrency/450911",
+      "date": "12.8.",
+      "datetime": "12.8. 01:26",
+      "rawDate": "2026-12-08T01:26:00+09:00",
+      "source": "토큰포스트",
+      "sourceGroup": "토큰포스트",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
       "id": "efdd0daf1048",
       "title": "9만명 유출 ‘굿닥’ 데이터, 다크웹 매물로?... 샘플 일부 실제로 확인 돼",
       "desc": "최근 병원 예약 플랫폼 굿닥 이용자 9만여명의 개인정보가 유출된 가운데, 사고 6일 만에 다크웹 포럼에서 굿닥 데이터라고 주장하는 판매글이 게시됐다. 샘플 일부가 실제 데이터인 것으로 분석돼, 대량의 의료 데이터가 불법 유통되고 있을 가능성을 시사한다.7일 다크웹 포럼에는 ‘굿닥 데이터 580만 행’이라고 주장하는 판매 글이 게시돼 있다. 다만 이 데이터가 최근 있었던 굿닥 이용자 개인정보 유출 건과 관련된 것인지는 아직 확인되지 않았다.앞서 지난달 27일 오전 11시 17분 경 굿닥 예약관리 시스템에서 API 인증 취약점을 통한",
@@ -375,6 +392,23 @@
       "tagCls": "tag-yellow",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "31b84091f84f",
+      "title": "[사설] LG엔솔 글로벌 생산 중단, 사이버 공격 심각성 입증",
+      "desc": "이후 절반 가량이 재가동 되긴 했지만 국내 대기업이 해킹 공격에 일부 시스템 중단이 아닌 글로벌 생산을... 전방위 해킹 의혹도 커지고 있다. 사이버 공격의 피해 규모가 기존의 정보유출 수준을 넘어섬에 따라...",
+      "url": "https://www.kmib.co.kr/article/20261207501746",
+      "date": "12.8.",
+      "datetime": "12.8. 01:11",
+      "rawDate": "2026-12-08T01:11:00+09:00",
+      "source": "kmib",
+      "sourceGroup": "kmib",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "f9bad9d5415e",
@@ -462,6 +496,23 @@
       "crawl": "지원"
     },
     {
+      "id": "85c703213e5a",
+      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      "desc": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+      "date": "12.8.",
+      "datetime": "12.8. 00:55",
+      "rawDate": "2026-12-08T00:55:18+09:00",
+      "source": "DarkReading",
+      "sourceGroup": "DarkReading",
+      "channel": "자체개발",
+      "region": "해외",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "en",
+      "crawl": "불안정"
+    },
+    {
       "id": "53180ca1fac7",
       "title": "AI 네트워크의 역설… “하나 뚫리면 전체 올스톱”",
       "desc": "반도체 업계 관계자는 “해킹으로 반도체 공장이 멈춘다면 개별 기업을 넘어 국가 안보가 송두리째... 2024년 2월 독일 배터리 제조사 바르타는 해킹 공격이 발생하자 이번 LG엔솔 사례처럼 전 세계 공장 5곳의 전산망을...",
@@ -530,6 +581,23 @@
       "crawl": "미측정"
     },
     {
+      "id": "2f1f44a195f7",
+      "title": "사이버공격에 멈춘 LG엔솔‥초유의 생산 중단",
+      "desc": "[이용준/ 극동대 해킹보안학과 교수] \"동일한 클라우드 환경에서 사이버공격이 발생하면 미국, 폴란드까지 영향을 미치기 때문에…\" 같은 날, LG CNS가 관리하는 LG 계열사 클라우드 서버도 사이버 공격을 받은 것으로...",
+      "url": "https://imnews.imbc.com/replay/2026/nw2500/article/6871643_36989.html",
+      "date": "12.8.",
+      "datetime": "12.8. 00:45",
+      "rawDate": "2026-12-08T00:45:00+09:00",
+      "source": "MBC",
+      "sourceGroup": "MBC",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
       "id": "106bdff601d7",
       "title": "[은행] 신한장학재단, 신규 장학생 180명 모집·긴급지원제도 신설…우...",
       "desc": "우리은행은 '우리WON인증서'의 이용 편의성과 보안 강화 성과를 인정받아 한국인터넷진흥원장 표창을... 편의성과 보안 강화 성과를 인정받아 한국인터넷진흥원장 표창을 받았다고 밝혔다. 우리WON인증서는...",
@@ -577,23 +645,6 @@
       "region": "국내",
       "tag": "보안",
       "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "e73d9b0332c1",
-      "title": "[사설] LG엔솔 생산중단·AI발 암호위기… 사이버 전략 새로 짜야",
-      "desc": "국내 대표 배터리 기업이 외부 해킹공격에 대응해 전 세계 공장 가동을 중단하는 초유의 사태가 벌어졌다.... 국내 대기업이 해킹 여파로 글로벌 생산활동을 멈춘 건 전례를 찾기 힘들다. 해킹공격이 금융권과 통신 및...",
-      "url": "https://www.segye.com/newsView/20261207515165?OutUrl=naver",
-      "date": "12.8.",
-      "datetime": "12.8. 00:38",
-      "rawDate": "2026-12-08T00:38:00+09:00",
-      "source": "세계일보",
-      "sourceGroup": "세계일보",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
     },
@@ -1188,23 +1239,6 @@
       "channel": "자체개발",
       "region": "국내",
       "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "f8da7b8fb7ad",
-      "title": "[사설] LG엔솔 ‘글로벌 셧다운’…K제조업 보안 총력전 나서야",
-      "desc": "정부 역시 국가첨단전략산업 전반의 보안 태세를 전면 재점검하고 실효성 있는 민관 합동 대응 체계를... 더욱이 최근 AI가 가상화폐의 보안 체계마저 위협할 수 있다는 우려가 제기되는 상황에서 제조 현장까지 뚫렸다는...",
-      "url": "https://www.sedaily.com/article/20123772?ref=naver",
-      "date": "12.8.",
-      "datetime": "12.8. 00:02",
-      "rawDate": "2026-12-08T00:02:00+09:00",
-      "source": "서울경제",
-      "sourceGroup": "서울경제",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
@@ -2075,23 +2109,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "미지원"
-    },
-    {
-      "id": "a98a6d59b0d6",
-      "title": "LG엔솔, 글로벌 생산시설 3분의 2 가동 재개…사이버 공격 수습 속도",
-      "desc": "현재까지 개인정보와 고객 정보 유출은 확인되지 않았으며, 일부 계열사 시스템은 복구돼 운영 중이다. LG에너지솔루션에서 발생한 사이버 공격과 계열사 클라우드PC에서 확인된 침해 의심 정황 사이의 연관성은 조사...",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750205",
-      "date": "12.7.",
-      "datetime": "12.7. 22:37",
-      "rawDate": "2026-12-07T22:37:00+09:00",
-      "source": "폴리뉴스",
-      "sourceGroup": "폴리뉴스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
     },
     {
       "id": "e64388fd1975",
@@ -5101,6 +5118,23 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "a19cf2e60271",
+      "title": "국가 전략 배터리 기술 노렸나…LG엔솔 ‘글로벌 셧다운’",
+      "desc": "인공지능(AI) 발전으로 해킹 수법이 고도화하면서 개인정보 유출을 넘어 제조 현장을 직접 노리는 사이버... 당시 해킹 조직 ‘아키라’는 다크웹을 통해 LG에너지솔루션 미국 공장에서 약 1.7테라바이트(TB) 분량의 내부...",
+      "url": "https://www.kmib.co.kr/article/20261207501671",
+      "date": "12.7.",
+      "datetime": "12.7. 19:09",
+      "rawDate": "2026-12-07T19:09:00+09:00",
+      "source": "kmib",
+      "sourceGroup": "kmib",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "4aeaa414e50b",
@@ -8467,40 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "f0c99d4dd261",
-      "title": "[핫이슈] LG그룹 사이버 피격…일부 계열사 '비상'",
-      "desc": "LG에너지솔루션은 전체 시스템의 보안을 검증하고, 검증 결과에 따라 법인별로 순차적으로 생산을 재개할... 이어 \"철저한 보안 점검을 통해 시스템의 안전성을 확보하고 조속히 서비스를 정상화해 업무 차질을...",
-      "url": "http://www.newswatch.kr/news/articleView.html?idxno=82266",
-      "date": "12.7.",
-      "datetime": "12.7. 17:22",
-      "rawDate": "2026-12-07T17:22:00+09:00",
-      "source": "newswatch",
-      "sourceGroup": "newswatch",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "정책/제도",
-      "tagCls": "tag-green",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "bfff5427ddc6",
-      "title": "히스로공항 보온병은 검색 전 비우고 통과 후 채운다",
-      "desc": "식수대는 네 개 터미널 화장실 인근에 표시 런던 히스로공항에서는 금속·보온병을 보안검색 전에 비워야 한다. 검색대를 통과한 뒤 터미널 곳곳의 식수대에서 물을 다시 채우면 된다. 검색 전 비울 때는 보안구역 밖...",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=417979",
-      "date": "12.7.",
-      "datetime": "12.7. 17:22",
-      "rawDate": "2026-12-07T17:22:00+09:00",
-      "source": "vegannews",
-      "sourceGroup": "vegannews",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
     }
   ]
 }
