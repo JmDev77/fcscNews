@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T08:29:52.926945+09:00",
+  "fetched_at": "2026-12-09T08:31:09.383285+09:00",
   "count": 500,
   "articles": [
     {
@@ -35,6 +35,23 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "1bb5012b727a",
+      "title": "금융권, 뚫린 보안망에 무너지는 신뢰… 당국 전수점검에도 피해 확산",
+      "desc": "9일 금융업계에 따르면 현대카드는 외부 해킹 공격으로 가맹점 정보 약 80만건이 유출된 사실을 확인했다. 올해 국내 카드업계에서 외부 해킹에 따른 정보 유출 피해가 발생한 것은 이번이 처음이다. 유출 항목에는...",
+      "url": "http://www.joseilbo.com/news/news_read.php?uid=581376&class=33&grp=",
+      "date": "12.9.",
+      "datetime": "12.9. 08:29",
+      "rawDate": "2026-12-09T08:29:00+09:00",
+      "source": "joseilbo",
+      "sourceGroup": "joseilbo",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "6b6456a76155",
@@ -86,6 +103,23 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "미지원"
+    },
+    {
+      "id": "85db2a89fe00",
+      "title": "美 인태사령관 “이란전에 병력 1만9000명 차출…대비태세 일부 소모”",
+      "desc": "사이버에서 벌어진다”고 답했다. 퍼파로는 우주 체계와 차세대 스텔스기 등을 거론한 마인크 공군장관의 답변에 동의하며 “100억 달러 전액을 장관이 제시한 우선순위에 쓰겠다”고 말했다. 개전 초기 우주 및 사이버에...",
+      "url": "https://www.joongang.co.kr/article/25485889",
+      "date": "12.9.",
+      "datetime": "12.9. 08:28",
+      "rawDate": "2026-12-09T08:28:00+09:00",
+      "source": "중앙일보",
+      "sourceGroup": "중앙일보",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
     },
     {
       "id": "00fc0ea20d7c",
@@ -8459,40 +8493,6 @@
       "date": "12.8.",
       "datetime": "12.8. 21:05",
       "rawDate": "2026-12-08T21:05:00+09:00",
-      "source": "TV조선",
-      "sourceGroup": "TV조선",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "불안정"
-    },
-    {
-      "id": "74e59236dfc1",
-      "title": "LG엔솔, 9일 오전 중 생산 정상화 전망…“피해액 최대 3144억”",
-      "desc": "외부 사이버 공격에 전 세계 생산시설의 가동을 중단했던 LG에너지솔루션이 공장 15곳 중 13곳에서 생산을... LG에너지솔루션은 지난 6일 새벽 랜섬웨어로 추정되는 외부 사이버 공격을 확인한 뒤 피해 확산을 막기 위해...",
-      "url": "https://www.khan.co.kr/article/202612082104005",
-      "date": "12.8.",
-      "datetime": "12.8. 21:04",
-      "rawDate": "2026-12-08T21:04:00+09:00",
-      "source": "경향신문",
-      "sourceGroup": "경향신문",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "랜섬웨어",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "12313f8418d2",
-      "title": "LG엔솔 공장 2곳은 사흘째 중단…LG그룹 이틀째 '클라우드' 차단",
-      "desc": "[리포트] 해킹 여파로 멈춰 섰던 LG에너지솔루션 공장들이 속속 다시 돌아가고 있습니다. 안전점검을 거쳐... 그룹 전산을 맡은 LG CNS가 해킹 흔적을 발견하고 계열사 업무용 클라우드 서버를 막았는데, LG디스플레이 등...",
-      "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890258.html",
-      "date": "12.8.",
-      "datetime": "12.8. 21:03",
-      "rawDate": "2026-12-08T21:03:00+09:00",
       "source": "TV조선",
       "sourceGroup": "TV조선",
       "channel": "자체개발",
