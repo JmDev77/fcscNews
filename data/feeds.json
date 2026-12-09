@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T02:31:13.848390+09:00",
+  "fetched_at": "2026-12-10T03:01:22.012417+09:00",
   "count": 500,
   "articles": [
     {
@@ -224,6 +224,23 @@
       "crawl": "지원"
     },
     {
+      "id": "e8b96f89de70",
+      "title": "에스투더블유, AI 모의해킹 플랫폼 ‘아트라(ARTRA)’ 출시",
+      "desc": "데이터 인텔리전스 기업 에스투더블유(488280, 이하 S2W)가 오는 16일 인공지능(AI) 기반 자율형 모의해킹... 모의해킹의 전 과정을 단일 플랫폼에서 수행한다. 올 한 해 보안업계는 ‘아르텍스(ARTEX)...",
+      "url": "https://sports.khan.co.kr/article/202612100248003?pt=nv",
+      "date": "12.10.",
+      "datetime": "12.10. 02:49",
+      "rawDate": "2026-12-10T02:49:00+09:00",
+      "source": "경향신문",
+      "sourceGroup": "경향신문",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미측정"
+    },
+    {
       "id": "9dfedd01ab48",
       "title": "“침투부터 유출, 30분이면 충분했다... 보안 체계 전반 점검해야”",
       "desc": "“최초 침투부터 정보 유출까지 30분도 걸리지 않았다”장운영 금융보안원 팀장은 9일 포스코타워 역삼에서 개최한 ‘2026 하반기 침해사고 정보공유 세미나’에서 발표자로 나서 인공지능(AI) 에이전트를 활용한 공격 동향 및 대응 방안을 제시했다. 공격자가 AI 에이전트에 목표를 부여하면 스스로 공격 계획을 세우고 외부 자산 탐색부터 취약점 확인, 침투, 정보 탈취까지 연속적으로 수행할 수 있기 때문에 공격의 모든 과정에 드는 시간이 획기적으로 줄었다는 설명이다. 장 팀장은 “최근 국내에서 발생한 침해사고에 AI를 활용한 것으로 추정되",
@@ -237,6 +254,23 @@
       "region": "국내",
       "tag": "해킹/침해",
       "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "b0248c162da4",
+      "title": "CNBC &quot;AI 업계의 '엄청난 자율규제' 시대 끝났다&quot;…정부 규제 요구 커지...",
+      "desc": "사이버 보안 위협에 대한 공포, 막대한 비용을 초래한 잇따른 대규모 서비스 장애 사태 등이 AI 안전... 특히 NSA의 내부 통신망 장애는 AI를 활용해 발견한 소프트웨어 보안 취약점에 대응하는 과정에서 발생한 것으로...",
+      "url": "https://www.newspim.com/news/view/20261210000013",
+      "date": "12.10.",
+      "datetime": "12.10. 02:39",
+      "rawDate": "2026-12-10T02:39:00+09:00",
+      "source": "뉴스핌",
+      "sourceGroup": "뉴스핌",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "취약점/CVE",
+      "tagCls": "tag-yellow",
       "lang": "ko",
       "crawl": "지원"
     },
@@ -1448,23 +1482,6 @@
       "crawl": "지원"
     },
     {
-      "id": "85970f277422",
-      "title": "S2W, 자율형 AI 모의해킹 플랫폼 아트라 출시...상시 취약점 점검 지원",
-      "desc": "에스투더블유(S2W, 대표 서상덕)가 오는 16일 AI 기반 자율형 모의해킹 플랫폼 '아트라(ARTRA)'를 정식 출시한다고 9일 밝혔다. 아트라는 AI 에이전트를 활용해 기업의 외부 노출 자산 탐색부터 공격자 관점의 침투 테스트, 결과 검증까지 모의해킹 전 과정을 단일 플랫폼에서 처리한다.보안업계에서는 올해 아르텍스(ARTEX), 사이버스트라이크AI(CyberStrikeAI) 등 AI 기반 해킹 도구가 실제 사이버공격에 악용된 사례가 잇따라 보고됐다. 대규모 언어모델(LLM) 기반 AI 에이전트가 공격 대상 탐색과 전략 수립, 실",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210094",
-      "date": "12.9.",
-      "datetime": "12.9. 23:55",
-      "rawDate": "2026-12-09T23:55:08+09:00",
-      "source": "데일리시큐",
-      "sourceGroup": "데일리시큐",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
       "id": "43a3ec0cd571",
       "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
       "desc": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.\n\nglibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
@@ -1890,6 +1907,23 @@
       "crawl": "지원"
     },
     {
+      "id": "209ba4aefc1b",
+      "title": "LG엔솔 전 세계 공장 재가동…&quot;보안 체계 지속 강화&quot;",
+      "desc": "앞서 LG에너지솔루션은 지난 6일 새벽 외부 사이버 공격 징후를 확인한 뒤 추가 피해 확산을 막기 위해 국내외 시스템을 선제적으로 차단했다. 이에 따라 충북 청주 오창에너지플랜트를 비롯한 전 세계 생산시설의...",
+      "url": "https://www.news1.kr/industry/general-industry/6381805",
+      "date": "12.9.",
+      "datetime": "12.9. 23:01",
+      "rawDate": "2026-12-09T23:01:00+09:00",
+      "source": "뉴스1",
+      "sourceGroup": "뉴스1",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미지원"
+    },
+    {
       "id": "e3a66e7253c7",
       "title": "&quot;말로 설명할 틈조차 없는 위급 상황 대비&quot;... 충남 모든 학교에 비상벨...",
       "desc": "교직원과 보안업체에 위기를 전파하겠다는 취지다. 눈에 띄는 점은 현장 적용의 속도다. 충남교육청은 별도의 신규 시스템을 구축하는 데 시간을 쏟기보다, 현재 각 학교와 계약된 기존 보안업체의 망을 활용해 비상벨을...",
@@ -2075,23 +2109,6 @@
       "tagCls": "tag-blue",
       "lang": "en",
       "crawl": "지원"
-    },
-    {
-      "id": "881c53e40647",
-      "title": "LG엔솔 전 공장 재가동…실적 충격 &quot;예상보다 작다&quot; vs &quot;정상화 별개&quot;",
-      "desc": "LG에너지솔루션(373220)이 사이버 공격 여파로 멈췄던 전 세계 생산시설 15곳을 사흘 만에 모두 재가동하면서... 지난 6일 새벽 외부 사이버 공격 징후 확인 뒤 피해 확산을 막기 위해 국내외 네트워크를 차단하고 공장...",
-      "url": "https://www.news1.kr/industry/general-industry/6381340",
-      "date": "12.9.",
-      "datetime": "12.9. 22:38",
-      "rawDate": "2026-12-09T22:38:00+09:00",
-      "source": "뉴스1",
-      "sourceGroup": "뉴스1",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "미지원"
     },
     {
       "id": "a0e9dca4ea76",
@@ -2398,23 +2415,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "1494240a4884",
-      "title": "LG엔솔, 사이버 공격 나흘 만에 공장 재가동 완료…&quot;기술·정보 탈취 없...",
-      "desc": "현재까지 기술 및 정보 탈취나 공장 제어권 상실 등 직접적인 해킹 피해는 확인되지 않았다. 회사 측은 악성코드가 활성화되기 전 선제적으로 시스템을 차단한 것으로 파악하고 있다. 생산 차질에 따른 실적 영향은 아직...",
-      "url": "https://www.ajunews.com/view/20261209151206289",
-      "date": "12.9.",
-      "datetime": "12.9. 22:12",
-      "rawDate": "2026-12-09T22:12:00+09:00",
-      "source": "아주경제",
-      "sourceGroup": "아주경제",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "미지원"
     },
     {
       "id": "ed1f471adad2",
@@ -3055,23 +3055,6 @@
       "rawDate": "2026-12-09T21:24:00+09:00",
       "source": "mediatoday",
       "sourceGroup": "mediatoday",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "e9c598d36441",
-      "title": "순천제일대 430명 개인정보 유출..&quot;보안 강화&quot;",
-      "desc": "전국적으로 대학을 대상으로 한 해킹 피해가 잇따르고 있는 가운데 순천제일대에서 교직원 430명의 개인정보가 유출된 것으로 나타났습니다. 제일대는 최근 교육부의 조사 결과, 한국사학재단이 개발한 내부 회계...",
-      "url": "https://ysmbc.co.kr/NewsArticle/1549531",
-      "date": "12.9.",
-      "datetime": "12.9. 21:20",
-      "rawDate": "2026-12-09T21:20:00+09:00",
-      "source": "ysmbc",
-      "sourceGroup": "ysmbc",
       "channel": "자체개발",
       "region": "국내",
       "tag": "해킹/침해",
@@ -8495,6 +8478,23 @@
       "rawDate": "2026-12-09T16:58:00+09:00",
       "source": "통일뉴스",
       "sourceGroup": "통일뉴스",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "정책/제도",
+      "tagCls": "tag-green",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "daf858fb792e",
+      "title": "마약 처벌 넘어…투약자 단약 돕는 '한국형 약물법정' 갖춰야",
+      "desc": "음성적인 경로로 직접 만나 거래하던 방식이 텔레그램·다크웹을 통한 비대면 직구로 바뀌면서 누구나... '던지기' 수법을 쓰는 점조직에선 투약자도 판매자가 누구인지 모른다. 핵심 공급책 대부분은 동남아시아 등...",
+      "url": "https://www.mk.co.kr/article/12230057",
+      "date": "12.9.",
+      "datetime": "12.9. 16:41",
+      "rawDate": "2026-12-09T16:41:00+09:00",
+      "source": "매일경제",
+      "sourceGroup": "매일경제",
       "channel": "자체개발",
       "region": "국내",
       "tag": "정책/제도",
