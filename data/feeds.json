@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T02:01:21.965634+09:00",
+  "fetched_at": "2026-12-12T02:31:12.317831+09:00",
   "count": 500,
   "articles": [
     {
@@ -139,6 +139,23 @@
       "crawl": "지원"
     },
     {
+      "id": "4afda00628ed",
+      "title": "FBI “북한 사이버 범죄자 끝까지 추적”…공개수배 24명",
+      "desc": "수배된 나머지 4명은 북한 정찰총국 산하 해킹 조직과 연계된 사이버 공격 혐의를 받고 있습니다.여기에는 금융기관 해킹과 가상화폐 탈취 등에 관여한 혐의로 2020년 체포영장이 발부된 박진혁과 전창혁, 김일 등이...",
+      "url": "https://www.voakorea.com/a/fbi-korean-cyber-suspects/8233958.html",
+      "date": "12.12.",
+      "datetime": "12.12. 02:08",
+      "rawDate": "2026-12-12T02:08:00+09:00",
+      "source": "VOA뉴스",
+      "sourceGroup": "VOA뉴스",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
       "id": "cd8e4c03d1d1",
       "title": "마이크로소프트 닷넷 결함 ‘네메시스’ 공격 하루 새 5배로... 헌트리스 “서버 3000여 대 영향”",
       "desc": "마이크로소프트 닷넷 프레임워크 결함 ‘네메시스’(NemesIIS, CVE-2026-142748)를 노린 공격이 하루 만에 다섯 배 넘게 불어났다. 보안 기업 헌트리스(Huntress)는 10일(현지시각) 오전 기준 자사 고객사 서버 3004대(약 2724개 조직)가 이 결함을 악용한 공격을 받았다고 밝혔다.네메시스는 인터넷 정보 서비스(IIS) 웹서버에서 돌아가는 구형 ASP.NET의 결함이다. 윈도 서버 2012~2025에서 쓰는 닷넷 프레임워크 기반 ASP.NET이 대상이고, 최신 ASP.NET 코어는 영향이 없다. 플랫폼 자체",
@@ -255,6 +272,23 @@
       "tag": "정책/제도",
       "tagCls": "tag-green",
       "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "b435e2a2b3ff",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "desc": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "date": "12.12.",
+      "datetime": "12.12. 01:41",
+      "rawDate": "2026-12-12T01:41:37+09:00",
+      "source": "TheHackerNews",
+      "sourceGroup": "TheHackerNews",
+      "channel": "자체개발",
+      "region": "해외",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "en",
       "crawl": "지원"
     },
     {
@@ -8467,40 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "42ffe2007098",
-      "title": "대전시교육청, 감사원 자체감사활동 심사 8년 연속 최고 등급 'A등급'",
-      "desc": "주요 우수 성과로는 ▷본청과 동·서부교육지원청 감사담당자 간 협업을 통한 감사 전문성 강화 ▷사전 예방과 컨설팅 중심 감사 활동 ▷사이버감사·일상감사 확대를 통한 학교 현장 업무 부담 경감 ▷감사 결과 이행...",
-      "url": "https://www.jbnews.com/news/articleView.html?idxno=1518162",
-      "date": "12.11.",
-      "datetime": "12.11. 15:22",
-      "rawDate": "2026-12-11T15:22:00+09:00",
-      "source": "jbnews",
-      "sourceGroup": "jbnews",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "ff11c2bd6a39",
-      "title": "엔비디아, 美 밖 일부 클라우드 업체에 GPU 판매 제한",
-      "desc": "관리와 보안 논란이 커진 데 따른 조치다. 앨리스 황이 임원으로 재직했던 데이터센터 업체 메가스피드는... 재발 방지를 위해 최고보안책임자(CSO)를 임원급으로 격상하고 사내 보안 체계도 강화하기로 했다.",
-      "url": "http://www.inews24.com/view/2036527",
-      "date": "12.11.",
-      "datetime": "12.11. 15:21",
-      "rawDate": "2026-12-11T15:21:00+09:00",
-      "source": "아이뉴스24",
-      "sourceGroup": "아이뉴스24",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "클라우드",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
     }
   ]
 }
