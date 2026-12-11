@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T03:31:13.527515+09:00",
+  "fetched_at": "2026-12-12T04:01:19.154955+09:00",
   "count": 500,
   "articles": [
     {
@@ -69,6 +69,23 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "5aa8b7b4f331",
+      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      "desc": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+      "date": "12.12.",
+      "datetime": "12.12. 03:26",
+      "rawDate": "2026-12-12T03:26:41+09:00",
+      "source": "DarkReading",
+      "sourceGroup": "DarkReading",
+      "channel": "자체개발",
+      "region": "해외",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "en",
+      "crawl": "불안정"
     },
     {
       "id": "ac1b1e6f4c17",
@@ -8482,23 +8499,6 @@
       "region": "국내",
       "tag": "보안",
       "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "5e6dfe23e0b7",
-      "title": "영재고 학생, 학교 서버 해킹...시험지·입시요강도 유출? [자막뉴스]",
-      "desc": "해당 학생은 지난 8월 처음 교내 메신저를 해킹하고, 이후 4개월간 교내 다른 서버의 취약점을 공격한 것으로... 또 학사 사이트도 해킹해 기숙사 외출과 외박 시스템을 조정했다는 의혹도 사실로 확인됐습니다. 하지만...",
-      "url": "https://www.ytn.co.kr/_ln/0134_202612111525573335",
-      "date": "12.11.",
-      "datetime": "12.11. 15:25",
-      "rawDate": "2026-12-11T15:25:00+09:00",
-      "source": "YTN",
-      "sourceGroup": "YTN",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
     }
