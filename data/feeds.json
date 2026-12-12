@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T20:50:38.242106+09:00",
+  "fetched_at": "2026-12-12T21:01:10.908809+09:00",
   "count": 500,
   "articles": [
     {
@@ -190,6 +190,40 @@
       "crawl": "지원"
     },
     {
+      "id": "bb4c2f4f9e57",
+      "title": "올겨울 옷 잘입는 남자들이 롱 코트 안에 입는 ‘이 셔츠’",
+      "desc": "공항 보안 검색대에 줄을 서 있거나 거리를 여유롭게 산책하는 등 예상치 못한 장소에서 이런 스타일을 발견하곤 한다. 신작 ‘와일드 호스 나인’을 홍보하는 샘 록웰부터 집업 후디를 입고 교황 레오 14세를 만난...",
+      "url": "https://www.gqkorea.co.kr/2026/12/12/%ec%98%ac%ea%b2%a8%ec%9a%b8-%ec%98%b7-%ec%9e%98%ec%9e%85%eb%8a%94-%eb%82%a8%ec%9e%90%eb%93%a4%ec%9d%b4-%eb%a1%b1-%ec%bd%94%ed%8a%b8-%ec%95%88%ec%97%90-%ec%9e%85%eb%8a%94-%ec%9d%b4-%ec%85%94%ec%b8%a0/?utm_source=naver&utm_medium=partnership",
+      "date": "12.12.",
+      "datetime": "12.12. 20:55",
+      "rawDate": "2026-12-12T20:55:00+09:00",
+      "source": "gqkorea",
+      "sourceGroup": "gqkorea",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미측정"
+    },
+    {
+      "id": "2f3ca974a75f",
+      "title": "“한준호 ‘외교성과’ 中합작사 모회사, 보안우려”…한준호 측 “논리...",
+      "desc": "그러면서 “문화·콘텐츠 협력 사업을 추진했다는 사실과 수년 뒤 협력 상대방의 모기업에서 발생한 전자제품 관련 보안 문제를 연결해 후보자의 안보관에 의문을 제기하는 것은 논리적 비약”이라고 반박했다. 한...",
+      "url": "https://biz.heraldcorp.com/article/10967603?ref=naver",
+      "date": "12.12.",
+      "datetime": "12.12. 20:53",
+      "rawDate": "2026-12-12T20:53:00+09:00",
+      "source": "헤럴드경제",
+      "sourceGroup": "헤럴드경제",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
       "id": "90594095876a",
       "title": "식품社 온라인몰도 개인정보 유출…풀무원, 57만여명 '피해'",
       "desc": "이어 \"풀무원은 이번 사고를 매우 엄중하게 받아들이고 있으며 향후 관계당국 조사에 긴밀히 협조하는 한편 정보보안 시스템과 개인정보 관리체계를 전반적으로 재점검하고 강화해 고객의 소중한 개인정보를 더욱...",
@@ -284,23 +318,6 @@
       "rawDate": "2026-12-12T20:20:00+09:00",
       "source": "코인리더스",
       "sourceGroup": "코인리더스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "7d347c5ac83c",
-      "title": "“韓 ‘성과 언급’ 中합작사 모회사, 보안 우려”…韓측 “사업 수년 ...",
-      "desc": "인사청문준비단은 또 “문화·콘텐츠 협력 사업을 추진했다는 사실과 수년 뒤 협력 상대방의 모기업에서 발생한 전자제품 관련 보안 문제를 연결해 후보자의 안보관에 의문을 제기하는 것은 논리적 비약”이라고...",
-      "url": "https://www.segye.com/newsView/20261212505970?OutUrl=naver",
-      "date": "12.12.",
-      "datetime": "12.12. 20:20",
-      "rawDate": "2026-12-12T20:20:00+09:00",
-      "source": "세계일보",
-      "sourceGroup": "세계일보",
       "channel": "자체개발",
       "region": "국내",
       "tag": "보안",
@@ -8483,23 +8500,6 @@
       "tag": "해킹/침해",
       "tagCls": "tag-red",
       "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "9148c30f52fe",
-      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-      "desc": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers.\nThe post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek.",
-      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-      "date": "12.11.",
-      "datetime": "12.11. 22:32",
-      "rawDate": "2026-12-11T22:32:50+09:00",
-      "source": "SecurityWeek",
-      "sourceGroup": "SecurityWeek",
-      "channel": "자체개발",
-      "region": "해외",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "en",
       "crawl": "지원"
     }
   ]
