@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T04:31:13.808084+09:00",
+  "fetched_at": "2026-12-13T05:01:22.006389+09:00",
   "count": 500,
   "articles": [
     {
@@ -131,6 +131,40 @@
       "rawDate": "2026-12-13T05:01:42+09:00",
       "source": "데일리시큐",
       "sourceGroup": "데일리시큐",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "75ecf2bfbc39",
+      "title": "청주 소상공인 보이스피싱 피해 210만원…'170만원' 보험금으로 보전",
+      "desc": "보이스피싱·해킹·휴대전화 분실에 따른 부당결제 피해는 피해액의 80%, 최대 300만원까지 보장한다. 인터넷 직거래와 쇼핑몰 사기는 최대 100만원까지 보상한다. 대출안심보험은 금융기관 대출이나 정책서민금융을...",
+      "url": "https://www.bzeronews.com/news/articleView.html?idxno=826688",
+      "date": "12.13.",
+      "datetime": "12.13. 05:00",
+      "rawDate": "2026-12-13T05:00:00+09:00",
+      "source": "bzeronews",
+      "sourceGroup": "bzeronews",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미측정"
+    },
+    {
+      "id": "d5940cb0c7ec",
+      "title": "[N위크] 李대통령 페루行 K방산 들썩...국산 잠수함 첫 남미수출 눈앞",
+      "desc": "최근 증시 상황과 시장 안정 조치, 대통령이 전권을 부여한 자본시장대전환위가 제시한 의무공개매수제 등 자본시장 개혁 과제에 대한 입장, 내년도 가계부채 관리 방향, 해킹 대응 방안 등에 대한 질의·응답이...",
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=209696",
+      "date": "12.13.",
+      "datetime": "12.13. 04:48",
+      "rawDate": "2026-12-13T04:48:00+09:00",
+      "source": "조세금융신문",
+      "sourceGroup": "조세금융신문",
       "channel": "자체개발",
       "region": "국내",
       "tag": "해킹/침해",
@@ -8467,40 +8501,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "미측정"
-    },
-    {
-      "id": "f827b4e3bf32",
-      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
-      "desc": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware.\nThe post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on SecurityWeek.",
-      "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-      "date": "12.12.",
-      "datetime": "12.12. 00:25",
-      "rawDate": "2026-12-12T00:25:18+09:00",
-      "source": "SecurityWeek",
-      "sourceGroup": "SecurityWeek",
-      "channel": "자체개발",
-      "region": "해외",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "en",
-      "crawl": "지원"
-    },
-    {
-      "id": "cc4ac0c9c5e8",
-      "title": "KISA, 화이트햇스쿨 4기 보안인재 412명 배출…누적 수료생 1,444명",
-      "desc": "한국인터넷진흥원(KISA)과 과학기술정보통신부가 인공지능(AI) 시대의 사이버 위협에 대응할 차세대 정보보호 전문인력 412명을 배출했다.KISA는 10일 판교 제2테크노밸리 메타버스허브 첨단공연장에서 차세대 보안 지도자 양성 과정인 화이트햇스쿨(Whitehat School) 제4기 졸업식을 개최했다.화이트햇스쿨은 2023년 시작된 중급 정보보호 전문인력 양성 과정이다. 만 26세 이하 미취업 청년 등을 대상으로 6개월간 정보보호 이론과 실무 프로젝트, 심화교육 등을 제공한다. 올해까지 누적 수료생은 1,444명이다.4기 교육생들은",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210187",
-      "date": "12.12.",
-      "datetime": "12.12. 00:20",
-      "rawDate": "2026-12-12T00:20:21+09:00",
-      "source": "데일리시큐",
-      "sourceGroup": "데일리시큐",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
     }
   ]
 }
