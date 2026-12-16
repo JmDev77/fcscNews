@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T01:01:25.851646+09:00",
+  "fetched_at": "2026-12-17T01:31:14.209084+09:00",
   "count": 500,
   "articles": [
     {
@@ -88,6 +88,23 @@
       "crawl": "지원"
     },
     {
+      "id": "0d38fb8d6f96",
+      "title": "웅진씽크빅 '딸기콩', 개인정보 유출은 없었지만 단독 앱 서비스 종료",
+      "desc": "먼저 개인정보 보안 점검과 관련해 웅진씽크빅은 이상 행위를 인지한 직후 해당 계정의 접속과 외부 접근... 24시간 보안 모니터링을 강화했다고 설명했다. 앞서 유출 가능성을 안내받았던 대상 고객에게는 조사 결과와...",
+      "url": "https://www.globale.co.kr/news/articleView.html?idxno=42304",
+      "date": "12.17.",
+      "datetime": "12.17. 01:14",
+      "rawDate": "2026-12-17T01:14:00+09:00",
+      "source": "globale",
+      "sourceGroup": "globale",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
       "id": "e181e7f5e385",
       "title": "브로드컴, AI가 파헤친 오픈소스 DB 구멍 겨냥…패치 자동화 내놨다",
       "desc": "사진=브로드컴 CI 브로드컴이 오픈소스 데이터베이스(DB)의 취약점을 찾아 고치는 작업을 자동화하는 보안 기능을 내놨다. 회사는 16일(현지시간) 성명에서 트루소스 데이터 서비스에 연속 보안 역량을 더했다고...",
@@ -137,6 +154,23 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "0e13a2047b5d",
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "desc": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "date": "12.17.",
+      "datetime": "12.17. 00:48",
+      "rawDate": "2026-12-17T00:48:55+09:00",
+      "source": "DarkReading",
+      "sourceGroup": "DarkReading",
+      "channel": "자체개발",
+      "region": "해외",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "en",
+      "crawl": "불안정"
     },
     {
       "id": "9e41e670ddb5",
@@ -8461,40 +8495,6 @@
       "rawDate": "2026-12-16T16:20:00+09:00",
       "source": "sateconomy",
       "sourceGroup": "sateconomy",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "b3a891822a0f",
-      "title": "CES 앞둔 삼성·LG… 美 B2B 영토 확장 vs 4색 AI 화질 혁신",
-      "desc": "사용자 맞춤형 AI와 보안 기능도 고도화했다. 고객과 자연스럽게 대화하며 의도와 상황적 맥락을 파악해 맞춤 솔루션을 먼저 예측·제안하는 '에이전틱 AI'와 고객 데이터를 보호하는 자체 보안 시스템 'LG 쉴드'가...",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3458087",
-      "date": "12.16.",
-      "datetime": "12.16. 16:20",
-      "rawDate": "2026-12-16T16:20:00+09:00",
-      "source": "천지일보",
-      "sourceGroup": "천지일보",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "f05202790bc8",
-      "title": "서울 중구, 권익위 공공기관 종합청렴도 평가 2년 연속 2등급 달성",
-      "desc": "아울러 국장에게 인사·업무상 고충을 전달하는 소통 창구를 신설했으며, 악성민원 피해직원 보호 매뉴얼 마련과 동 주민센터 민원안내보안관 확대 배치도 추진했다. 주민이 일상에서 겪는 불편과 불합리한 관행을...",
-      "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160287874966913",
-      "date": "12.16.",
-      "datetime": "12.16. 16:20",
-      "rawDate": "2026-12-16T16:20:00+09:00",
-      "source": "siminilbo",
-      "sourceGroup": "siminilbo",
       "channel": "자체개발",
       "region": "국내",
       "tag": "보안",
