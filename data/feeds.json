@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T06:53:58.292980+09:00",
+  "fetched_at": "2026-12-19T07:01:17.777901+09:00",
   "count": 500,
   "articles": [
     {
@@ -32,6 +32,23 @@
       "channel": "자체개발",
       "region": "국내",
       "tag": "랜섬웨어",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "1856fcf7bfbc",
+      "title": "[천지일보 이슈종합] 서울 집값 하락에도 토허구역 연장·정부 부채 역대...",
+      "desc": "◆정기점검 대신 상시 방어로… 정부, AI 시대 보안 종합대책 발표☞ 정부가 AI 기반 사이버 공격과 개인정보 유출에 대응하기 위해 국가 보안체계를 상시 예방·능동 방어 중심으로 전환한다. 해킹 범죄 법정형을 최대...",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3458757",
+      "date": "12.19.",
+      "datetime": "12.19. 07:00",
+      "rawDate": "2026-12-19T07:00:00+09:00",
+      "source": "천지일보",
+      "sourceGroup": "천지일보",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
@@ -8478,23 +8495,6 @@
       "rawDate": "2026-12-18T15:50:00+09:00",
       "source": "discoverynews",
       "sourceGroup": "discoverynews",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "07b628f9f7b8",
-      "title": "티머니모빌리티, 결제내역 6만2659건 유출 확인…중복 제외 수치",
-      "desc": "회사는 이 수치가 결제 거래 건수이며, 개인정보가 유출된 실제 인원과는 다르다고 설명했다. 회사에 따르면 지난 14일 외부 침해 사실을 인지한 시스템은 가맹점의 결제 내역을 조회하고 정산하는 내부 업무용...",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=424882",
-      "date": "12.18.",
-      "datetime": "12.18. 15:50",
-      "rawDate": "2026-12-18T15:50:00+09:00",
-      "source": "vegannews",
-      "sourceGroup": "vegannews",
       "channel": "자체개발",
       "region": "국내",
       "tag": "해킹/침해",
