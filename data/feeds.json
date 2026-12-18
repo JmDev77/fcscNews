@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T03:31:18.431873+09:00",
+  "fetched_at": "2026-12-19T04:01:29.760099+09:00",
   "count": 500,
   "articles": [
     {
@@ -52,6 +52,40 @@
       "tagCls": "tag-green",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "ddb522a4ecab",
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "desc": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "date": "12.19.",
+      "datetime": "12.19. 03:38",
+      "rawDate": "2026-12-19T03:38:26+09:00",
+      "source": "DarkReading",
+      "sourceGroup": "DarkReading",
+      "channel": "자체개발",
+      "region": "해외",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "en",
+      "crawl": "불안정"
+    },
+    {
+      "id": "90d64f912766",
+      "title": "던파 '제국 전쟁', 유일 가치 지키고 득템 재미 되살린다",
+      "desc": "모험가가 선계에 머무는 동안 힘을 키워 온 제국은 탈취한 사도의 기운과 천계의 기술력을 결합해 압도적인... 세트 장비는 '5·3·3' 구조로 돌아오며, 계정 내 모든 캐릭터가 장비를 함께 쓰는 '계정귀속 무기고'도 도입된다....",
+      "url": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1785999",
+      "date": "12.19.",
+      "datetime": "12.19. 03:36",
+      "rawDate": "2026-12-19T03:36:00+09:00",
+      "source": "gamemeca",
+      "sourceGroup": "gamemeca",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "956bc974b437",
@@ -1355,23 +1389,6 @@
       "rawDate": "2026-12-18T23:19:00+09:00",
       "source": "연합뉴스TV",
       "sourceGroup": "연합뉴스TV",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "677e2e4f8165",
-      "title": "던파, 다시 아라드로…'제국 전쟁' 시즌 막 오른다",
-      "desc": "제국은 탈취한 사도의 기운과 천계 기술로 병력을 키워 아라드 전역에 전쟁을 선포한다. 모험가의 아픈... '계정귀속 무기고'에는 특정 콘텐츠에서 얻은 계정귀속 세트 장비와 레거시 무기를 보관해 다른 캐릭터로 꺼내 쓸...",
-      "url": "https://www.dailian.co.kr/news/view/1729360/?sc=Naver",
-      "date": "12.18.",
-      "datetime": "12.18. 23:15",
-      "rawDate": "2026-12-18T23:15:00+09:00",
-      "source": "데일리안",
-      "sourceGroup": "데일리안",
       "channel": "자체개발",
       "region": "국내",
       "tag": "보안",
@@ -8484,23 +8501,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "미측정"
-    },
-    {
-      "id": "3ee524667846",
-      "title": "[그래픽] 사이버보안·개인정보보호 종합대책 주요 내용",
-      "desc": "정부는 AI 기반 상시 위험관리 체계를 도입하고 해킹 범죄의 징역형 상한을 현행 5년에서 10년으로, 주요정보통신기반시설 대상 해킹은 10년에서 20년으로 높이는 방안을 추진한다. 해킹 사고 증거를 은닉하거나 위...",
-      "url": "https://www.news1.kr/photos/8270989",
-      "date": "12.18.",
-      "datetime": "12.18. 15:14",
-      "rawDate": "2026-12-18T15:14:00+09:00",
-      "source": "뉴스1",
-      "sourceGroup": "뉴스1",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "미지원"
     }
   ]
 }
