@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T02:53:04.810635+09:00",
+  "fetched_at": "2026-12-19T03:01:30.842072+09:00",
   "count": 500,
   "articles": [
     {
@@ -34,6 +34,40 @@
       "tag": "정책/제도",
       "tagCls": "tag-green",
       "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "88422f31fc6f",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "desc": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\n\"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "date": "12.19.",
+      "datetime": "12.19. 02:45",
+      "rawDate": "2026-12-19T02:45:31+09:00",
+      "source": "TheHackerNews",
+      "sourceGroup": "TheHackerNews",
+      "channel": "자체개발",
+      "region": "해외",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "en",
+      "crawl": "지원"
+    },
+    {
+      "id": "e0040e1fafa6",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "desc": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\nThe list of exploited vulnerabilities is below -\n\n\n  CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "date": "12.19.",
+      "datetime": "12.19. 02:44",
+      "rawDate": "2026-12-19T02:44:35+09:00",
+      "source": "TheHackerNews",
+      "sourceGroup": "TheHackerNews",
+      "channel": "자체개발",
+      "region": "해외",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "en",
       "crawl": "지원"
     },
     {
@@ -8467,40 +8501,6 @@
       "tagCls": "tag-green",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "e8549cd73b05",
-      "title": "화신사이버대-해운대여성인력개발센터, 상호 교류 및 협력 활성화 맞손",
-      "desc": "화신사이버대학교(총장 황주권)는 해운대여성인력개발센터(센터장 윤나영)와 상호 교류 및 협력 활성화를... 화신사이버대학교는 앞으로도 지역사회 유관기관과의 협력을 확대하며, 다양한 계층의 교육 수요에 부응하고...",
-      "url": "https://www.busan.com/view/busan/view.php?code=2026121815124950349",
-      "date": "12.18.",
-      "datetime": "12.18. 15:14",
-      "rawDate": "2026-12-18T15:14:00+09:00",
-      "source": "부산일보",
-      "sourceGroup": "부산일보",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "2327533cdbc9",
-      "title": "당신의 뇌가 해킹된다면…\"새로운 인권 '인지적 자유' 보장해야\"",
-      "desc": "컴퓨터를 해킹하면 무슨 생각을 하는지도 알게 될 테니 말이다. 따라서 이런 신경기술 시대에는 '사상의... 저자는 \"우리의 뇌는 특별한 보호가 필요하다\"며 \"다른 온라인 활동이나 휴대전화 통화처럼 우리의 뇌도 해킹...",
-      "url": "https://www.yna.co.kr/view/AKR20261218116600005?input=1195m",
-      "date": "12.18.",
-      "datetime": "12.18. 15:11",
-      "rawDate": "2026-12-18T15:11:00+09:00",
-      "source": "연합뉴스",
-      "sourceGroup": "연합뉴스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "불안정"
     }
   ]
 }
