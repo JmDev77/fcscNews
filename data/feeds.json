@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T01:31:18.438876+09:00",
+  "fetched_at": "2026-12-20T02:01:25.676722+09:00",
   "count": 500,
   "articles": [
     {
@@ -131,6 +131,40 @@
       "rawDate": "2026-12-20T02:39:43+09:00",
       "source": "보안뉴스",
       "sourceGroup": "보안뉴스",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "ec5878950b1a",
+      "title": "연방정부, LA28 올림픽 보안비 10억 달러($1 billion) 신청 개시…지역 당...",
+      "desc": "연방재난관리청(FEMA)이 18일 발표한 공고에 따르면 2028년 로스앤젤레스 올림픽·패럴림픽(LA28) 보안을... 전 LA 시의원 제브 야로슬라프스키(Zev Yaroslavsky)는 카운티 보안관실에만 30억 달러($3 billion), LA 경찰국장...",
+      "url": "https://www.radiokorea.com/news/article.php?uid=513169",
+      "date": "12.20.",
+      "datetime": "12.20. 01:56",
+      "rawDate": "2026-12-20T01:56:00+09:00",
+      "source": "radiokorea",
+      "sourceGroup": "radiokorea",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미측정"
+    },
+    {
+      "id": "685dcd870477",
+      "title": "레저, 리뷰 업체 Yotpo 보안 사고로 주문내역 복제…결제정보·복구 문구...",
+      "desc": "Trezor는 2022년 Mailchimp 침해와 2024년 고객지원 포털 해킹(최대 6만 6,000명 위험)을 겪었다. Bitkey는 12월 배송 파트너 유출의 영향을 받았다.Trezor는 12월 14일에도 물류 파트너 Skladon 해킹으로 고객 11만 4,133명이 영향을...",
+      "url": "https://www.wikitree.co.kr/articles/1184705",
+      "date": "12.20.",
+      "datetime": "12.20. 01:30",
+      "rawDate": "2026-12-20T01:30:00+09:00",
+      "source": "위키트리",
+      "sourceGroup": "위키트리",
       "channel": "자체개발",
       "region": "국내",
       "tag": "해킹/침해",
@@ -8467,40 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "d43ee88d5234",
-      "title": "우리금융, 정보보호도 내부통제로…한국씨티은행 출신 보안 전문가 영입",
-      "desc": "최근 금융권에서는 인공지능(AI)을 활용한 해킹과 개인정보 유출 사고가 잇따르고 있다. 우리은행도 전날... 정진완 행장은 기존 2차 인증체계를 우회한 해킹으로 파악하고 있다며 정보보호 관리체계 전반을 원점에서...",
-      "url": "https://sateconomy.co.kr/news/view/1065622128314358",
-      "date": "12.18.",
-      "datetime": "12.18. 23:14",
-      "rawDate": "2026-12-18T23:14:00+09:00",
-      "source": "sateconomy",
-      "sourceGroup": "sateconomy",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "e4cd563517e2",
-      "title": "[종합] 제국 전쟁 개막, 에버블랙과 기수도 온다! 2026 던파 페스티벌 총...",
-      "desc": "내년 1월 28일 시즌12 '제국 전쟁'이 시작되면 최고 레벨이 115에서 120으로 오르고, 무기고를 통해 계정 내 다른... 교전 구역에서도 관문 입장권이 필요하면 '침투', 콘텐츠 재화가 필요하면 '탈취', 둘 다 모으려면 '격전'을...",
-      "url": "https://www.inven.co.kr/webzine/news/?news=324776",
-      "date": "12.18.",
-      "datetime": "12.18. 23:12",
-      "rawDate": "2026-12-18T23:12:00+09:00",
-      "source": "인벤",
-      "sourceGroup": "인벤",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
     }
   ]
 }
