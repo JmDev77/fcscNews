@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T03:31:18.046960+09:00",
+  "fetched_at": "2026-12-20T04:01:23.084788+09:00",
   "count": 500,
   "articles": [
     {
@@ -114,6 +114,23 @@
       "rawDate": "2026-12-20T04:01:11+09:00",
       "source": "데일리시큐",
       "sourceGroup": "데일리시큐",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "2588a5daed6f",
+      "title": "네바다 헬스링크 가입자 4만1000명 개인정보 유출…빠져나간 항목은 공...",
+      "desc": "네바다 인디펜던트에 따르면 이 매체는 NHA에 피해자가 더 늘 가능성과 플랫폼 보안을 추가로 강화할 계획이 있는지 물었다. NHA는 즉시 답하지 않았다. 따라서 피해 규모가 커질지와 후속 보안 대책이 나올지는 아직...",
+      "url": "https://www.wikitree.co.kr/articles/1184711",
+      "date": "12.20.",
+      "datetime": "12.20. 03:40",
+      "rawDate": "2026-12-20T03:40:00+09:00",
+      "source": "위키트리",
+      "sourceGroup": "위키트리",
       "channel": "자체개발",
       "region": "국내",
       "tag": "보안",
@@ -6376,23 +6393,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "da3dd78ebab2",
-      "title": "일리노이 건강보험 가입자 6만3천명 개인정보 유출",
-      "desc": "이번 사고로 가입 시스템 운영이 일시 중단됐으며, 당국은 보안 취약점을 보완한 뒤 13일 서비스를 복구했다. 다만 구체적으로 어떤 개인정보가 노출됐는지와 2차 피해 발생 여부는 아직 확인되지 않았다. 주정부는...",
-      "url": "https://www.koreadaily.com/article/20261218140445072",
-      "date": "12.19.",
-      "datetime": "12.19. 07:06",
-      "rawDate": "2026-12-19T07:06:00+09:00",
-      "source": "koreadaily",
-      "sourceGroup": "koreadaily",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "취약점/CVE",
-      "tagCls": "tag-yellow",
-      "lang": "ko",
-      "crawl": "미측정"
     },
     {
       "id": "3a46ec45a90d",
