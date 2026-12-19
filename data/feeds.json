@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T04:01:23.084788+09:00",
+  "fetched_at": "2026-12-20T04:31:19.373430+09:00",
   "count": 500,
   "articles": [
     {
@@ -84,6 +84,23 @@
       "region": "국내",
       "tag": "해킹/침해",
       "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "2417a0094a34",
+      "title": "쿠바, 미군 정찰 비행 증가에 방어 태세 격상…&quot;공습 대비&quot; 경고",
+      "desc": "한 당국자는 임박한 행동을 뜻하는 것은 아니라고 선을 그었고, 미 국방부는 작전 보안을 이유로 세부 확인을 거부했다. 도널드 트럼프 미 대통령은 지난 15일 플로리다 G20 정상회의에서 쿠바를 \"실패한 국가\"라고 부른 데...",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=853382",
+      "date": "12.20.",
+      "datetime": "12.20. 04:28",
+      "rawDate": "2026-12-20T04:28:00+09:00",
+      "source": "제민일보",
+      "sourceGroup": "제민일보",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
     },
@@ -8483,23 +8500,6 @@
       "tag": "해킹/침해",
       "tagCls": "tag-red",
       "lang": "en",
-      "crawl": "지원"
-    },
-    {
-      "id": "57beb24a2f35",
-      "title": "딥엑스, CES 2027서 피지컬 AI의 상용화 해법 찾는다…AWS·에릭슨·가와...",
-      "desc": "현대차·기아, 포스코DX, LG유플러스, 바이두 등과 양산 협력을 진행하며 스마트팩토리, 로봇, 보안, 카메라, 서버 등 다양한 산업 분야에서 글로벌 50여 개 기업과 협력하고 있다. 피지컬 AI 시장이 상용화 단계로...",
-      "url": "https://www.venturesquare.net/1138562/",
-      "date": "12.18.",
-      "datetime": "12.18. 23:31",
-      "rawDate": "2026-12-18T23:31:00+09:00",
-      "source": "벤처스퀘어",
-      "sourceGroup": "벤처스퀘어",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
       "crawl": "지원"
     }
   ]
