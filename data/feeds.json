@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T02:31:21.297737+09:00",
+  "fetched_at": "2026-12-21T03:01:22.411786+09:00",
   "count": 500,
   "articles": [
     {
@@ -35,6 +35,23 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "cdcaeeefe7a5",
+      "title": "“출발할 때 공항 얼마나 붐빌까?” 인천공항 시간대별 예상 여객 수 확...",
+      "desc": "해당 구간은 공항이 제시하는 혼잡도 분류이며, 보안검색이나 출국심사에 걸리는 시간을 분 단위로 알려주는 수치는 아니다. 예상 인원은 시간대별 출발 여객 규모를 보여주는 지표다. 따라서 비행기 출발 시각과...",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=426663",
+      "date": "12.21.",
+      "datetime": "12.21. 02:44",
+      "rawDate": "2026-12-21T02:44:00+09:00",
+      "source": "vegannews",
+      "sourceGroup": "vegannews",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "38c2f6584f69",
@@ -8484,23 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "미측정"
-    },
-    {
-      "id": "4fc99218012a",
-      "title": "[디깅노트] 토니 스타크 없는 동굴, 드론 국산화의 동상이몽",
-      "desc": "핵심 부품을 중국에 의존하면 유사시 해킹으로 군사기밀이 새거나 수출 통제 한 번으로 아군 기체가 멈춰 설 수 있다. 미국 등 동맹국 방산 시장을 두드려도 중국산 배제는 이제 생존 조건이다. 돌아보면 업계 스스로...",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=681791",
-      "date": "12.20.",
-      "datetime": "12.20. 07:00",
-      "rawDate": "2026-12-20T07:00:00+09:00",
-      "source": "블로터",
-      "sourceGroup": "블로터",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
     }
   ]
 }
