@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T01:05:59.338749+09:00",
+  "fetched_at": "2026-12-21T01:31:04.404898+09:00",
   "count": 500,
   "articles": [
     {
@@ -52,6 +52,57 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "012dd02142bb",
+      "title": "몰래 찍는 스마트안경 이제 그만...'촬영 중' 불빛 켜야,스마트안경 첫...",
+      "desc": "우선 안내서로 시작한 뒤 기술 변화와 사회적 영향을 지켜보며 내용을 보완해 나갈 계획입니다. 또 기술의 편익은 충분히 누리되 개인정보 침해 위험은 최소화하는 균형 잡힌 접근이 필요하다고 강조했습니다.",
+      "url": "https://www.jibs.co.kr/news/articles/articlesDetail/68918?feed=na",
+      "date": "12.21.",
+      "datetime": "12.21. 01:14",
+      "rawDate": "2026-12-21T01:14:00+09:00",
+      "source": "JIBS",
+      "sourceGroup": "JIBS",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미측정"
+    },
+    {
+      "id": "9f2d2d1c7f74",
+      "title": "오피스웍스, 리뷰 업체 Bazaarvoice 뚫려 이메일·주문번호 노출…카드는...",
+      "desc": "알디·AMP뱅크까지, 외부 업체 사고가 이어졌다대형 슈퍼마켓 체인 알디(Aldi)도 보안 사고를 인지했다고... 이번 사례들은 온라인 후기와 로열티 서비스를 외부 플랫폼에 맡기는 소매업체들이 공급망 보안 위험에...",
+      "url": "https://www.wikitree.co.kr/articles/1184879",
+      "date": "12.21.",
+      "datetime": "12.21. 01:12",
+      "rawDate": "2026-12-21T01:12:00+09:00",
+      "source": "위키트리",
+      "sourceGroup": "위키트리",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "ecca7045a270",
+      "title": "한수원 이어 산업인력공단도 뚫렸다...공공기관 보안 '구멍 숭숭'",
+      "desc": "한국수력원자력과 한국산업인력공단 홈페이지가 연이어 해킹을 당해 임직원과 이용자 9만8000명 가량의 개인정보가 빠져나갔습니다. 한수원은 지난 17일 오후 7시 50분쯤 외부 해커가 홈페이지 이용자 인증 절차의 허점을...",
+      "url": "https://www.jibs.co.kr/news/articles/articlesDetail/68917?feed=na",
+      "date": "12.21.",
+      "datetime": "12.21. 01:09",
+      "rawDate": "2026-12-21T01:09:00+09:00",
+      "source": "JIBS",
+      "sourceGroup": "JIBS",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "ecb1d73b9caf",
@@ -749,23 +800,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "미측정"
-    },
-    {
-      "id": "9a952a968573",
-      "title": "한수원 이어 산업인력공단도 뚫렸다…개인정보 9만 8000명 유출",
-      "desc": "한국수력원자력과 한국산업인력공단이 운영하는 홈페이지가 잇따라 해킹 공격을 받아 임직원과 이용자 등... 18일 해킹 공격을 받았다. 공단은 이날 오전 9시 42분께 개인정보에 대한 비정상적인 접근 정황을 포착하고...",
-      "url": "https://www.sedaily.com/article/20129004?ref=naver",
-      "date": "12.20.",
-      "datetime": "12.20. 23:23",
-      "rawDate": "2026-12-20T23:23:00+09:00",
-      "source": "서울경제",
-      "sourceGroup": "서울경제",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
     },
     {
       "id": "e5faadeee524",
@@ -8467,40 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "0e61de35e7b7",
-      "title": "[단독] 단 10명이 年 80만건 청구…AI 결합한 ‘알 권리’의 역습",
-      "desc": "자료의 존재 여부와 공개 가능 범위를 확인하고 개인·보안정보를 일일이 가리는 작업을 하느라 매일같이... 이어 “여러 공개 정보를 AI로 분석해 개인ㆍ보안 정보 등을 식별할 가능성도 커졌다. 정보공개와 개인정보...",
-      "url": "https://www.joongang.co.kr/article/25489085",
-      "date": "12.20.",
-      "datetime": "12.20. 07:00",
-      "rawDate": "2026-12-20T07:00:00+09:00",
-      "source": "중앙일보",
-      "sourceGroup": "중앙일보",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "e58f38263971",
-      "title": "끊이지 않는 개인정보 유출…국가 차원의 대비책 '절실' [주간필담]",
-      "desc": "정부는 지난해 10월에도 주요 시스템 점검과 기업의 보안투자 확대를 담은 정보보호 종합대책을 내놨습니다. 하지만 그 뒤에도 유출이 이어진 만큼, 점검 이후를 눈여겨봐야 합니다. 정부가 보안 강화를 당부한 뒤 기업이...",
-      "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=206924",
-      "date": "12.20.",
-      "datetime": "12.20. 07:00",
-      "rawDate": "2026-12-20T07:00:00+09:00",
-      "source": "시사오늘",
-      "sourceGroup": "시사오늘",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미지원"
     }
   ]
 }
