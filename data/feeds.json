@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T04:57:17.335878+09:00",
+  "fetched_at": "2026-12-22T05:01:24.770458+09:00",
   "count": 500,
   "articles": [
     {
@@ -80,6 +80,23 @@
       "rawDate": "2026-12-22T11:26:58+09:00",
       "source": "데일리시큐",
       "sourceGroup": "데일리시큐",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "43b498b8ceaf",
+      "title": "[2026결산-②통신] SKT·KT·LGU+, AI매출 27% UP…보안투자 22%↑",
+      "desc": "또 지난해 겪었던 해킹 사고를 토대로 정보보호 보안 관련 투자를 평균 22% 가량 증가시켜 올해 사고... 설립해 해킹 및 정보유출 대응력 강화에 주력했다. KT는 엔비디아와 손잡고 AI 기술력을 토대로 한 6G...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097299",
+      "date": "12.22.",
+      "datetime": "12.22. 05:00",
+      "rawDate": "2026-12-22T05:00:00+09:00",
+      "source": "신아일보",
+      "sourceGroup": "신아일보",
       "channel": "자체개발",
       "region": "국내",
       "tag": "해킹/침해",
@@ -8482,23 +8499,6 @@
       "region": "국내",
       "tag": "해킹/침해",
       "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "1eed6da2cda0",
-      "title": "깊이가 다른 글로벌 투자 정보 GAM - 맛보기편 (12/21)",
-      "desc": "[AI 일러스트=황숙혜 기자] 센티넬원 52주 신고가 ① AI가 연 '사이버보안 황금기' 센티넬원 로고 [사진=업체 홈페이지] [2027 해외 유망주] 유제품 대장주 '이리' 주목① 기술주 독주 속 소비주 반격 [AI 이미지 = ]",
-      "url": "https://www.newspim.com/news/view/20261221000661",
-      "date": "12.21.",
-      "datetime": "12.21. 16:59",
-      "rawDate": "2026-12-21T16:59:00+09:00",
-      "source": "뉴스핌",
-      "sourceGroup": "뉴스핌",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
     }
