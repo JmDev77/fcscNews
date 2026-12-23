@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T03:01:24.276120+09:00",
+  "fetched_at": "2026-12-24T03:31:32.596743+09:00",
   "count": 500,
   "articles": [
     {
@@ -46,6 +46,23 @@
       "rawDate": "2026-12-24T04:56:26+09:00",
       "source": "데일리시큐",
       "sourceGroup": "데일리시큐",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "ea028cab3c54",
+      "title": "'다크소드'에 뚫린 아이폰 가상자산 지갑…해외 뉴스 9곳서 악성코드 적...",
+      "desc": "기사 이해를 위해 ai로 제작된 이미지 아이폰 가상자산 지갑을 노린 해킹 공격이 해외 뉴스 웹사이트 9곳에서 확인됐다. 아이베리파이(iVerify)는 지난 11일 보고서에서 아랍에미리트와 튀르키예, 아르헨티나...",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=854696",
+      "date": "12.24.",
+      "datetime": "12.24. 03:14",
+      "rawDate": "2026-12-24T03:14:00+09:00",
+      "source": "제민일보",
+      "sourceGroup": "제민일보",
       "channel": "자체개발",
       "region": "국내",
       "tag": "해킹/침해",
@@ -8484,23 +8501,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "미지원"
-    },
-    {
-      "id": "610460714630",
-      "title": "앤트로픽 채용 사이트인 줄 알았는데…구글 기업계정·2단계 인증까지 ...",
-      "desc": "계정 보안에 주의가 요구된다. [그래픽=구글 제미나이(Google Gemini) 활용 이미지]  인공지능(AI) 기업... 계정 보안에 주의가 요구된다. 23일 이스트시큐리티 시큐리티대응센터(ESRC)에 따르면 앤트로픽의 채용 사이트로...",
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573177",
-      "date": "12.23.",
-      "datetime": "12.23. 16:16",
-      "rawDate": "2026-12-23T16:16:00+09:00",
-      "source": "중앙이코노미뉴스",
-      "sourceGroup": "중앙이코노미뉴스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
     }
   ]
 }
