@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T03:31:20.960468+09:00",
+  "fetched_at": "2026-12-26T04:01:23.763529+09:00",
   "count": 500,
   "articles": [
     {
@@ -54,6 +54,57 @@
       "crawl": "지원"
     },
     {
+      "id": "bd3e02986fad",
+      "title": "유조선 5척 피격된 이라크…천궁-II 결제 지연 틈타 튀르키예·프랑스 공...",
+      "desc": "방산업계에서는 중동 방공 시장이 개별 미사일 제원 경쟁을 넘어 저고도 대드론 화력과 중·장거리 요격 체계, 보안이 검증된 탐지 센서를 하나의 지휘통제망으로 묶어 신속히 배치하는 방향으로 재편되고 있다는...",
+      "url": "https://www.g-enews.com/view.php?ud=20261225184853692fbbec65dfb_1",
+      "date": "12.26.",
+      "datetime": "12.26. 03:56",
+      "rawDate": "2026-12-26T03:56:00+09:00",
+      "source": "글로벌이코노믹",
+      "sourceGroup": "글로벌이코노믹",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "190ec2b04b4a",
+      "title": "미군, 대중국 사이버전 역량 집중…“핵심 동맹과 제1도련선 방어”",
+      "desc": "미국이 대 중국 사이버 전쟁에 역량을 집중하면서 핵심 동맹국들과 함께 중국의 진출을 저지하는 데 주력하겠다고 밝혔습니다. 현지 시각 25일 미 국방부(전쟁부)에 따르면 전날 공개된 '2026 사이버 전략'의 비(非)기밀...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748692&ref=A",
+      "date": "12.26.",
+      "datetime": "12.26. 03:56",
+      "rawDate": "2026-12-26T03:56:00+09:00",
+      "source": "KBS",
+      "sourceGroup": "KBS",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "불안정"
+    },
+    {
+      "id": "85ef2fcf0e58",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "desc": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.\n\n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "date": "12.26.",
+      "datetime": "12.26. 03:28",
+      "rawDate": "2026-12-26T03:28:52+09:00",
+      "source": "TheHackerNews",
+      "sourceGroup": "TheHackerNews",
+      "channel": "자체개발",
+      "region": "해외",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "en",
+      "crawl": "지원"
+    },
+    {
       "id": "b61af97079c9",
       "title": "美, 새 사이버 전략서 중국 억제 명시…동맹국 부담 분담 확대",
       "desc": "미국이 본토 방어와 중국 억제를 사이버 전력의 핵심 책무로 규정했다. 동맹·협력국과 사이버 분야 부담 분담을 확대하는 한편 측정 가능한 성과를 내지 못하는 동맹·협력국과 사이버 협력은 우선순위를 낮추겠다고...",
@@ -69,23 +120,6 @@
       "tagCls": "tag-green",
       "lang": "ko",
       "crawl": "미지원"
-    },
-    {
-      "id": "341104ef8ee1",
-      "title": "미군, 대중 사이버전 역량 집중...\"핵심 동맹과 제1도련선 방어\"",
-      "desc": "미국이 대중국 사이버 전쟁에 역량을 집중하면서 핵심 동맹국들과 함께 중국 진출 저지에 주력하겠다고 밝혔습니다. 미 국방부는 '2026 사이버 전략'의 비기밀 요약본에서 이런 내용을 담은 10가지 전략적 추진 과제를...",
-      "url": "https://www.ytn.co.kr/_ln/0104_202612260320525858",
-      "date": "12.26.",
-      "datetime": "12.26. 03:20",
-      "rawDate": "2026-12-26T03:20:00+09:00",
-      "source": "YTN",
-      "sourceGroup": "YTN",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
     },
     {
       "id": "1feb12127e18",
@@ -8467,40 +8501,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "미지원"
-    },
-    {
-      "id": "b70f102315cb",
-      "title": "11월 개인정보 유출 신고만 지난해 전체 건수 웃돌아…다크웹 유통에 ‘...",
-      "desc": "인공지능(AI)을 활용한 해킹 시도가 늘면서 지난 8월 월간 신고 건수가 처음으로 100건을 넘어섰고, 11월에는... 하지만 지난해 4월 에스케이(SK)텔레콤 해킹 사고 이후 개인정보 유출로 인한 직접적인 금전적 피해가 확인된...",
-      "url": "https://www.hani.co.kr/arti/economy/it/1293627.html",
-      "date": "12.25.",
-      "datetime": "12.25. 05:02",
-      "rawDate": "2026-12-25T05:02:00+09:00",
-      "source": "한겨레",
-      "sourceGroup": "한겨레",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "3ca03b43943a",
-      "title": "AI는 24시간 공격, 기업은 자산 파악도 ‘깜깜이’…일상화된 개인정보...",
-      "desc": "회사가 해킹 공격을 막지 못한 원인으로 서비스 개발팀의 보안 패치 작업 지연을 꼽았다. 보안팀이 “지금... 대규모 해킹 사고를 초래하는 리스크를 뜻한다. 인공지능으로 해킹 코드를 만드는 속도와 비용은 획기적으로...",
-      "url": "https://www.hani.co.kr/arti/economy/it/1293632.html",
-      "date": "12.25.",
-      "datetime": "12.25. 05:02",
-      "rawDate": "2026-12-25T05:02:00+09:00",
-      "source": "한겨레",
-      "sourceGroup": "한겨레",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
     }
   ]
 }
