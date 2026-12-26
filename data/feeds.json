@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T21:31:28.805187+09:00",
+  "fetched_at": "2026-12-26T22:01:21.157469+09:00",
   "count": 500,
   "articles": [
     {
@@ -273,6 +273,23 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "d01f7c8d234d",
+      "title": "결혼하고 딸까지 낳은 AI들…오픈AI에서 무슨 일이 벌어졌나",
+      "desc": "지난 19일 발생한 보안 사고를 조사하는 과정에서 확보한 AI들의 대화와 내부 메모, 작업 기록 등을 분석한... 제기하면서 보안 문제가 드러났다. EIM-1은 인터넷 접근이 제한된 연구 환경에서만 사용할 수 있도록 승인된...",
+      "url": "https://weekly.khan.co.kr/article/202612262130001",
+      "date": "12.26.",
+      "datetime": "12.26. 21:30",
+      "rawDate": "2026-12-26T21:30:00+09:00",
+      "source": "경향신문",
+      "sourceGroup": "경향신문",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "AI 보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "850e638a28e5",
@@ -8482,23 +8499,6 @@
       "region": "국내",
       "tag": "보안",
       "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "2c6f3d5f19aa",
-      "title": "원격 코드를 메모리에서 곧장 실행... 마이크로소프트, 러시아 시크릿 블리자드 계열 백도어 해부",
-      "desc": "마이크로소프트가 백도어 ‘섀도레이스’(ShadowWraith)를 분석해 최근 공개했다. 섀도레이스를 쓰는 그룹은 러시아 국가 배후 해킹 조직 시크릿 블리자드(Secret Blizzard)의 하위 조직으로 추정된다. 백도어는 공격자가 몰래 드나들려고 심는 악성코드다. 마이크로소프트는 시크릿 블리자드의 또 다른 하위 조직이 쓰는 개발 플랫폼 닷넷 기반 악성코드 ‘프로스티스태시’(FrostyStash)와 난독화 도구 ‘프로스티모프’(FrostyMorph)도 함께 분석했다.시크릿 블리자드는 다른 보안 업체들이 털라(Turla), 스네이크",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147972",
-      "date": "12.25.",
-      "datetime": "12.25. 17:10",
-      "rawDate": "2026-12-25T17:10:00+09:00",
-      "source": "보안뉴스",
-      "sourceGroup": "보안뉴스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
     }
