@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T02:01:25.153627+09:00",
+  "fetched_at": "2026-12-27T02:31:13.432455+09:00",
   "count": 500,
   "articles": [
     {
@@ -254,6 +254,23 @@
       "region": "국내",
       "tag": "해킹/침해",
       "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "c745f18f71f8",
+      "title": "인도네시아가 디젤 대신 러시아 부유식 원전을 택한 이유",
+      "desc": "감독 범위는 안전과 보안, 핵물질 안전조치, 방사성 폐기물 관리, 핵손해 배상 책임, 핵물질 운송 전반을 포괄한다. 하엔드라 차장은 기관 간 협력이 규제청의 감독과 허가 독립성을 해쳐서는 안 된다고 선을 그었다....",
+      "url": "https://www.g-enews.com/view.php?ud=2026122622055759418c1ed9d56c_1",
+      "date": "12.27.",
+      "datetime": "12.27. 02:30",
+      "rawDate": "2026-12-27T02:30:00+09:00",
+      "source": "글로벌이코노믹",
+      "sourceGroup": "글로벌이코노믹",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
     },
@@ -8482,23 +8499,6 @@
       "region": "국내",
       "tag": "정책/제도",
       "tagCls": "tag-green",
-      "lang": "ko",
-      "crawl": "미지원"
-    },
-    {
-      "id": "1caf2c608ae2",
-      "title": "금융사기 막으려 만든 시스템이 뚫렸다…은행연합회 5만9000명 정보 유출",
-      "desc": "앞선 사고 이후 은행연합회가 자체 보안 점검을 실시했는지, 금융당국이 유사 시스템에 대한 추가 점검이나 보안 강화 지침을 전달했는지가 핵심 쟁점으로 떠오른다. 은행연합회의 공개 발표에는 주민등록번호가...",
-      "url": "http://www.wemakenews.co.kr/news/view.php?no=27178",
-      "date": "12.25.",
-      "datetime": "12.25. 18:00",
-      "rawDate": "2026-12-25T18:00:00+09:00",
-      "source": "wemakenews",
-      "sourceGroup": "wemakenews",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "미지원"
     }
