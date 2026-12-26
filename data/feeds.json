@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T02:31:13.432455+09:00",
+  "fetched_at": "2026-12-27T03:01:22.256380+09:00",
   "count": 500,
   "articles": [
     {
@@ -254,6 +254,23 @@
       "region": "국내",
       "tag": "해킹/침해",
       "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "839776ec3689",
+      "title": "정전 경고 커진 미국 전력망, 아마존과 비스트라가 소형 원전 짓는다",
+      "desc": "비스트라는 기존 원전 부지를 쓰면 보안 시설과 비상 대응 자원을 그대로 활용할 수 있다고 밝혔다. 기존 송전선로에 연결할 수 있고 수십 년간 쌓은 운영 이력과 부지 데이터를 인허가 절차에 쓸 수 있다는 판단이다....",
+      "url": "https://www.g-enews.com/view.php?ud=2026122622295635198c1ed9d56c_1",
+      "date": "12.27.",
+      "datetime": "12.27. 02:40",
+      "rawDate": "2026-12-27T02:40:00+09:00",
+      "source": "글로벌이코노믹",
+      "sourceGroup": "글로벌이코노믹",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
     },
@@ -8484,23 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "10785a2e9272",
-      "title": "수업 중 태블릿이 멈추면... 답 못 하는 학교",
-      "desc": "고장 난 기기를 고치고 무선망과 서버, 보안을 다루는 일은 전문 기술이다. 초·중등교육법 제20조는 교사는... 수리와 무선망, 서버, 정보보안, 계정과 프로그램 관리는 교육지원청의 전문 인력이 맡는다. 그리고 누구든...",
-      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297400&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-      "date": "12.25.",
-      "datetime": "12.25. 18:01",
-      "rawDate": "2026-12-25T18:01:00+09:00",
-      "source": "오마이뉴스",
-      "sourceGroup": "오마이뉴스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "정책/제도",
-      "tagCls": "tag-green",
-      "lang": "ko",
-      "crawl": "미지원"
     }
   ]
 }
