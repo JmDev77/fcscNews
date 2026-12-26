@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T08:31:05.408197+09:00",
+  "fetched_at": "2026-12-27T08:37:56.593999+09:00",
   "count": 500,
   "articles": [
     {
@@ -18,6 +18,57 @@
       "tagCls": "tag-red",
       "lang": "en",
       "crawl": "불안정"
+    },
+    {
+      "id": "0bbde69ac5e0",
+      "title": "[K-뷰티를 만든 사람들⑨] 상품기획자 출신 이선정의 승부수…올리브영...",
+      "desc": "자유 침해 증거가 부족하다며 과징금 5억 원과 시정명령을 취소했고, 2025년 9월 대법원이 상고를 기각해... 현재 기후위기 대응 세계적 NGO인 푸른아시아 전문위원이며, 소비자 환경활동 보상과 개인신용정보 플랫폼도...",
+      "url": "https://www.newsverse.kr/news/articleView.html?idxno=12385",
+      "date": "12.27.",
+      "datetime": "12.27. 08:36",
+      "rawDate": "2026-12-27T08:36:00+09:00",
+      "source": "newsverse",
+      "sourceGroup": "newsverse",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미측정"
+    },
+    {
+      "id": "4563d6a439c9",
+      "title": "코인베이스, 성탄절에 털렸다…피해액 1158억원 추정",
+      "desc": "미국 최대 가상자산 거래소 코인베이스가 성탄절에 해킹으로 회삿돈을 도난당했다. 회사는 ‘소액’... 해킹은 같은 날 발생했다. 렁글호퍼 CSO는 오류를 바로잡았다면서 “현재 이번 일을 저지른 이들을 추적하고...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01170966645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "date": "12.27.",
+      "datetime": "12.27. 08:33",
+      "rawDate": "2026-12-27T08:33:00+09:00",
+      "source": "이데일리",
+      "sourceGroup": "이데일리",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "679736ae89c4",
+      "title": "앤타틱월렛 해킹에 서버 중단…'전액 보상' 약속, 온체인 추정 250만달러",
+      "desc": "회사는 26일 공식 텔레그램에 CEO 명의 성명을 올려 해킹을 인정하고 손실을 자사 준비금에서 전액... 게시물로 해킹을 시인했다. 간격은 3시간 46분이다. 앤타틱월렛은 키르기스스탄 비슈케크에 법인을 둔...",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=855402",
+      "date": "12.27.",
+      "datetime": "12.27. 08:32",
+      "rawDate": "2026-12-27T08:32:00+09:00",
+      "source": "제민일보",
+      "sourceGroup": "제민일보",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
     },
     {
       "id": "4499126bd7ba",
@@ -8450,57 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "미지원"
-    },
-    {
-      "id": "95c444b83f2b",
-      "title": "쇼핑·여행·로봇청소기까지…中 기업에 쌓이는 한국인 개인정보",
-      "desc": "중국 기업들이 국내 쇼핑·여행 플랫폼은 물론 로봇청소기와 전기차 시장까지 빠르게 영역을 넓히면서 한국인의 개인정보 관리에 대한 우려가 커지고 있다. 구매 내역과 여행 일정부터 집 내부 구조와 차량 위치까지...",
-      "url": "https://www.newsis.com/view/NISX20261223_0003920430",
-      "date": "12.26.",
-      "datetime": "12.26. 00:00",
-      "rawDate": "2026-12-26T00:00:00+09:00",
-      "source": "뉴시스",
-      "sourceGroup": "뉴시스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미지원"
-    },
-    {
-      "id": "71d1b640d74b",
-      "title": "일하라고 모아놨더니 연애하고 결혼까지…AI들의 '사내연애' 전말",
-      "desc": "오픈AI는 인명이나 재산 피해는 없었지만 이번 일을 내부 보안 사고로 분류했다. 지난 19일 EIM1의 내부 사용을 일시 중단한 뒤 한층 엄격한 조건 아래 사용을 재개하기로 했다. 다만 오픈AI는 에이전트들이 보인 행동...",
-      "url": "https://weekly.chosun.com/news/articleView.html?idxno=61077",
-      "date": "12.25.",
-      "datetime": "12.25. 23:49",
-      "rawDate": "2026-12-25T23:49:00+09:00",
-      "source": "조선일보",
-      "sourceGroup": "조선일보",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "16f962da4afa",
-      "title": "군부대 경비 민간인이 맡는다…한국군 경비체계 대전환",
-      "desc": "다만 군사시설의 출입 통제와 경비를 민간 인력이 담당하는 데 따른 보안 문제와 비상상황 대응 능력에 대한... 다만 군사시설의 특수성을 고려한 보안 유지와 위기 대응 능력을 어떻게 확보하느냐가 사업 확대의 관건이...",
-      "url": "https://www.dt.co.kr/article/12102408?ref=naver",
-      "date": "12.25.",
-      "datetime": "12.25. 23:39",
-      "rawDate": "2026-12-25T23:39:00+09:00",
-      "source": "디지털타임스",
-      "sourceGroup": "디지털타임스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
     }
   ]
 }
