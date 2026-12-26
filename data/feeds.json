@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T00:01:16.061540+09:00",
+  "fetched_at": "2026-12-27T00:16:18.180497+09:00",
   "count": 500,
   "articles": [
     {
@@ -273,6 +273,57 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "a5ab4fb3bc58",
+      "title": "한국결제네트웍스발 사고, 서울대병원 고객 카드번호·유효기간 유출",
+      "desc": "병원은 두 시기 모두 카드 뒷면 보안코드(CVC) 정보와 진료정보는 유출되지 않았다고 밝혔다. 그러나... 대응 조치와 관련해 병원은 한국결제네트웍스가 시스템 관리사의 정밀조사를 진행하고 보안 모니터링과...",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029747",
+      "date": "12.27.",
+      "datetime": "12.27. 00:10",
+      "rawDate": "2026-12-27T00:10:00+09:00",
+      "source": "nbntv",
+      "sourceGroup": "nbntv",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "c3eae2c6e7ba",
+      "title": "이더리움 헤고타, 양자내성 키 등록 수수료 없앤다…스테이킹 운영사 준...",
+      "desc": "체계의 보안 감사 3회 가운데 1차는 12월 23일 시작하기로 했다.투표권 차등 배분, 대형 운영자 상시 참여... 지분이 합쳐지기 전에는 에포크별 경제적 보안이 낮아질 수 있다. 짧은 장애 때 벌칙 노출이 달라질 수 있다....",
+      "url": "https://www.wikitree.co.kr/articles/1186617",
+      "date": "12.27.",
+      "datetime": "12.27. 00:10",
+      "rawDate": "2026-12-27T00:10:00+09:00",
+      "source": "위키트리",
+      "sourceGroup": "위키트리",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "f80112bf454e",
+      "title": "“실적만 봐선 안 돼…2027년 중동·대만·미중 패권경쟁 주목해야”",
+      "desc": "중국이 여론 조작과 사이버 공격에 이어 해상 봉쇄와 선박 검사 등으로 대만에 대한 압박을 강화할 경우, 전면전이 아니더라도 해상 운송과 글로벌 공급망에 충격이 발생할 수 있다는 것이다. 한국은 에너지와 원자재...",
+      "url": "https://www.newsis.com/view/NISX20261223_0003921221",
+      "date": "12.27.",
+      "datetime": "12.27. 00:00",
+      "rawDate": "2026-12-27T00:00:00+09:00",
+      "source": "뉴시스",
+      "sourceGroup": "뉴시스",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미지원"
     },
     {
       "id": "977942eb2e29",
@@ -8450,57 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "미측정"
-    },
-    {
-      "id": "d2e378e4a354",
-      "title": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상",
-      "desc": "범용 AI 확산으로 대기업과 정부기관으로 제한되던 해킹 대상이 중소기업과 소규모 물류망 등으로 확대됐다. 특정 기업의 해킹 피해가 공급망을 타고 다른 산업으로 전이되는 일도 비일비재하다. 물리적 국경과 산업...",
-      "url": "https://www.hankyung.com/article/2026122524151",
-      "date": "12.25.",
-      "datetime": "12.25. 17:37",
-      "rawDate": "2026-12-25T17:37:00+09:00",
-      "source": "한국경제",
-      "sourceGroup": "한국경제",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "62981ac2beda",
-      "title": "미국의 대중국 반도체 수출 통제, 한국경제의 운명은?",
-      "desc": "이번 법안에는 AI 감시법(OVERWATCH Act), 칩 보안법(Chip Security Act), 매치법(MATCH Act) 등 중국에 대한 기술통제를 강화하는 여러 조치가 포함됐다. 쉽게 말하면 미국의 최첨단 AI 반도체를 중국에 팔지 못하도록 하고 일부...",
-      "url": "http://www.tongilnews.com/news/articleView.html?idxno=218691",
-      "date": "12.25.",
-      "datetime": "12.25. 17:36",
-      "rawDate": "2026-12-25T17:36:00+09:00",
-      "source": "통일뉴스",
-      "sourceGroup": "통일뉴스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "2b07f1dd717e",
-      "title": "&quot;고금리에도 AI 붐 안 꺾여…데이터센터 수요가 공급 압도&quot;",
-      "desc": "이제 비트코인과 여타 가상화폐는 취약한 암호화 기술 탓에 AI 해킹 위험에도 처해 있다. 20년이 지난 지금 가장 큰 발명품이 고작 스테이블코인이다. 인플레이션이나 부채·재정적자로 법정화폐의 가치가 훼손될 것을...",
-      "url": "https://www.mk.co.kr/article/12243018",
-      "date": "12.25.",
-      "datetime": "12.25. 17:32",
-      "rawDate": "2026-12-25T17:32:00+09:00",
-      "source": "매일경제",
-      "sourceGroup": "매일경제",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
     }
   ]
 }
