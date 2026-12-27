@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T14:31:24.918871+09:00",
+  "fetched_at": "2026-12-27T14:33:45.949675+09:00",
   "count": 500,
   "articles": [
     {
@@ -118,6 +118,23 @@
       "region": "국내",
       "tag": "정책/제도",
       "tagCls": "tag-green",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "e388a1d29e8b",
+      "title": "유효기간 없는 '평생 신분증'…도용·위조 막을 근본 해법은 [주민등록...",
+      "desc": "구조적인 보안 취약점이 될 수 있다\"며 \"주민등록증 갱신을 단순한 신분증 교체가 아닌 국가 신원인증... 관리할 필요가 있다\"며 \"실물 주민등록증의 정기 갱신과 모바일 신분증의 보안성 강화가 병행돼야 한다\"고 짚었다.",
+      "url": "https://www.fnnews.com/news/202612270200071488",
+      "date": "12.27.",
+      "datetime": "12.27. 14:31",
+      "rawDate": "2026-12-27T14:31:00+09:00",
+      "source": "파이낸셜뉴스",
+      "sourceGroup": "파이낸셜뉴스",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "취약점/CVE",
+      "tagCls": "tag-yellow",
       "lang": "ko",
       "crawl": "지원"
     },
@@ -8481,23 +8498,6 @@
       "channel": "자체개발",
       "region": "국내",
       "tag": "클라우드",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "ffe4212a4e60",
-      "title": "美 수출통제 고삐…中 반도체 굴기 가능할까",
-      "desc": "첨단 AI 반도체 수출에 대한 의회의 감독을 강화하는 AI 감시법과 반도체의 위치를 추적하고 밀반출을 탐지할 수 있도록 보안장치 도입을 요구하는 칩 보안법도 포함됐다. 도널드 트럼프 미국 대통령은 법안에...",
-      "url": "http://www.4th.kr/news/articleView.html?idxno=2124958",
-      "date": "12.26.",
-      "datetime": "12.26. 09:46",
-      "rawDate": "2026-12-26T09:46:00+09:00",
-      "source": "4th",
-      "sourceGroup": "4th",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "미측정"
