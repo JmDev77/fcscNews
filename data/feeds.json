@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T02:31:12.608769+09:00",
+  "fetched_at": "2026-12-29T03:01:21.287067+09:00",
   "count": 500,
   "articles": [
     {
@@ -292,6 +292,57 @@
       "crawl": "지원"
     },
     {
+      "id": "984fd44d288c",
+      "title": "쿠바 공습 앞장선 루비오, 침묵한 밴스…공화당 외교노선 온도차",
+      "desc": "밴스 부통령의 갑작스러운 마러라고 방문이 작전 보안에 영향을 줄 수 있다는 우려도 있었던 것으로 전해졌다. 쿠바 공산정권의 변화는 쿠바 이민자 가정 출신인 루비오 장관이 오랫동안 추구해온 정치적 목표 가운데...",
+      "url": "https://www.hani.co.kr/arti/international/america/1294074.html",
+      "date": "12.29.",
+      "datetime": "12.29. 02:56",
+      "rawDate": "2026-12-29T02:56:00+09:00",
+      "source": "한겨레",
+      "sourceGroup": "한겨레",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "7037ad111fc5",
+      "title": "대한의사협회 회원정보 유출, 면허번호·회비·징계 여부 포함",
+      "desc": "대한의사협회 홈페이지가 해킹돼 회원정보가 외부로 유출됐다. 협회는 안내문에서 믿고 맡긴 정보를 지키지 못한 점을 사과하고 확인된 사실과 조치 계획을 밝혔다. 안내문에 따르면 해커는 24일 오후 협회 홈페이지에...",
+      "url": "https://www.globale.co.kr/news/articleView.html?idxno=42514",
+      "date": "12.29.",
+      "datetime": "12.29. 02:46",
+      "rawDate": "2026-12-29T02:46:00+09:00",
+      "source": "globale",
+      "sourceGroup": "globale",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "ce680b9bdb32",
+      "title": "인천시, 그린벨트 항공사진 정밀 판독… 신축·증축 등 1860건 확인",
+      "desc": "또 보안 심사를 통과해 대외 공개가 가능한 공간정보는 시 지도포털 ‘아이맵(imap.incheon.go.kr)’을 통해 시민들에게 개방한다. 이원주 인천시 도시계획국장은 “항공사진 판독은 불법 개발행위를 조기에 발견하고...",
+      "url": "https://ic.newdaily.co.kr/site/data/html/2026/12/29/2026122950007.html",
+      "date": "12.29.",
+      "datetime": "12.29. 02:46",
+      "rawDate": "2026-12-29T02:46:00+09:00",
+      "source": "뉴데일리",
+      "sourceGroup": "뉴데일리",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "정책/제도",
+      "tagCls": "tag-green",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
       "id": "931d69fb0458",
       "title": "플레인비트·성균관대, 디지털 증거인멸 대응 연구 성과…국내외 논문 5편 발표",
       "desc": "디지털 포렌식 및 침해사고 대응 전문기업 플레인비트(Plainbit. 대표 김진국)는 자사 위협연구팀과 성균관대학교 연구진이 공동으로 참여하고 있는 ‘디지털 환경에서의 증거인멸행위 증명 및 대응 기술 개발’ 연구사업에서 성균관대 연구진이 2026년 국내외 논문 5편을 발표했다고 밝혔다.이번 연구사업은 과학기술정보통신부 재원으로 정보통신기획평가원(IITP)이 지원하는 정부 연구개발 사업(RS-2024-00398745)이다. 디지털 환경에서 발생하는 증거 삭제와 은닉, 위조, 변조 등의 행위를 탐지하고 이를 입증할 수 있는 기술 개발과",
@@ -476,6 +527,23 @@
       "tag": "정책/제도",
       "tagCls": "tag-green",
       "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "257aeb3a1b68",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "desc": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds?\n\nIt works the other way around, too.",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "date": "12.29.",
+      "datetime": "12.29. 02:00",
+      "rawDate": "2026-12-29T02:00:39+09:00",
+      "source": "TheHackerNews",
+      "sourceGroup": "TheHackerNews",
+      "channel": "자체개발",
+      "region": "해외",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "en",
       "crawl": "지원"
     },
     {
@@ -4066,23 +4134,6 @@
       "crawl": "미측정"
     },
     {
-      "id": "313b8b6874f7",
-      "title": "[단독] 대한의사협회 개인정보 유출…성명·면허번호·출신 의대 등 털...",
-      "desc": "대한의사협회(의협) 홈페이지가 해킹당해 회원 개인정보가 유출됐다. 의협은 28일 회원들에게 문자와 이메일로 유출 사실을 알리고 사과했다. 의협에 따르면 해커는 지난 24일 오후 협회 홈페이지에 침입해 관리자 계정을...",
-      "url": "https://www.joongang.co.kr/article/25491388",
-      "date": "12.28.",
-      "datetime": "12.28. 18:55",
-      "rawDate": "2026-12-28T18:55:00+09:00",
-      "source": "중앙일보",
-      "sourceGroup": "중앙일보",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
       "id": "537129d9b280",
       "title": "[분석①] 알파벳, 클라우드 매출 103%↑…올해 설비투자 최대 2050억 달러...",
       "desc": "3월 마무리한 보안업체 위즈(Wiz) 인수(295억 달러) 매출도 클라우드 부문에 들어간다. 자율주행 웨이모 등 '기타 사업'은 3분기 20억4700만 달러 영업손실을 냈고, 부문 사이에서 공동으로 쓰는 AI 연구개발 비용...",
@@ -4353,23 +4404,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "72f94e00ed2d",
-      "title": "인천시, 그린벨트 항공사진 판독… 변동사항 1,860건 확인",
-      "desc": "시는 지속적인 항공사진 판독과 공간정보 갱신을 통해 불법 개발행위 관리의 사각지대를 줄이고, 보안심사를 거쳐 공개 가능한 공간정보는 아이맵을 통해 시민들에게 제공할 예정이다. [글로벌에픽 김민성 CP / ]",
-      "url": "https://www.globalepic.co.kr/view.php?ud=2026122813524245936e1e092a28_29",
-      "date": "12.28.",
-      "datetime": "12.28. 18:34",
-      "rawDate": "2026-12-28T18:34:00+09:00",
-      "source": "globalepic",
-      "sourceGroup": "globalepic",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "정책/제도",
-      "tagCls": "tag-green",
-      "lang": "ko",
-      "crawl": "미측정"
     },
     {
       "id": "8ad9ff638af7",
@@ -8467,40 +8501,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "e2ed958888ba",
-      "title": "[단독] 이상 거래 잡으려다 정상 결제까지 막았다…KB국민카드 한때 결...",
-      "desc": "지난 23일에는 부가가치통신망(VAN) 사업자인 한국신용카드결제가 해킹으로 고객의 신용카드번호 등이 유출된 사실을 공개했다. 한국신용카드결제는 추가 피해를 막기 위해 카드사와 협조해 FDS 강화 등 예방 조치에...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03552246645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "date": "12.28.",
-      "datetime": "12.28. 16:11",
-      "rawDate": "2026-12-28T16:11:00+09:00",
-      "source": "이데일리",
-      "sourceGroup": "이데일리",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "44b4ed0e7b80",
-      "title": "[AI 해킹①] 1년간 30곳 털던 해커, AI로 44일 만에 60곳 뚫었다",
-      "desc": "두 배에 달하는 60곳을 해킹하는 데 걸린 시간은 불과 44일이었다. 기술이 일취월장한 건 없었다. 달라진... 업계에 따르면 관세청은 12월 25일 여행자 휴대품 세관신고 웹사이트에서 AI를 활용한 해킹으로 추정되는...",
-      "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262336",
-      "date": "12.28.",
-      "datetime": "12.28. 16:10",
-      "rawDate": "2026-12-28T16:10:00+09:00",
-      "source": "insightkorea",
-      "sourceGroup": "insightkorea",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "미측정"
     }
   ]
 }
