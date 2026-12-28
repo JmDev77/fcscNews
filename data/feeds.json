@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T03:31:23.455447+09:00",
+  "fetched_at": "2026-12-29T04:01:19.553393+09:00",
   "count": 500,
   "articles": [
     {
@@ -186,6 +186,40 @@
       "region": "국내",
       "tag": "AI 보안",
       "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "78fc27069a46",
+      "title": "팔로알토 네트웍스 &quot;AI 공격 프레임워크, 두 달 동안 2배 이상 증가&quot;",
+      "desc": "2026년 7월 깃허브에 공개된 오픈소스 도구 아르텍스는 공개 10주 만에 주목받는 공격 플랫폼으로 부상하며 'AI 해킹 시대'를 본격화했다. AOF는 인간 공격자의 지시를 받아, 제공된 피해자 정보를 바탕으로 초기 정찰을...",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301709",
+      "date": "12.29.",
+      "datetime": "12.29. 03:42",
+      "rawDate": "2026-12-29T03:42:00+09:00",
+      "source": "데이터넷",
+      "sourceGroup": "데이터넷",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "dc4b6b306251",
+      "title": "CU스쿨 서버 뚫려 점주·근무자 4만8469명 정보 유출…급여액까지 드러...",
+      "desc": "이어 “사안에 대해 무거운 책임을 통감한다”며 “앞으로 고객 정보를 더욱 안전하게 보호할 수 있도록 전사 보안 정책과 관련 체계 전반을 검토하고 보완하겠다”고 덧붙였다.GS25 점주 교육 플랫폼도 같은 달 외부...",
+      "url": "https://www.wikitree.co.kr/articles/1187137",
+      "date": "12.29.",
+      "datetime": "12.29. 03:38",
+      "rawDate": "2026-12-29T03:38:00+09:00",
+      "source": "위키트리",
+      "sourceGroup": "위키트리",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "정책/제도",
+      "tagCls": "tag-green",
       "lang": "ko",
       "crawl": "지원"
     },
@@ -525,23 +559,6 @@
       "channel": "자체개발",
       "region": "국내",
       "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "f03ea9a651df",
-      "title": "CU 점주·근무자 4만8000명 개인정보 유출",
-      "desc": "BGF리테일이 운영하는 편의점 CU의 점주 및 근무자 4만8000여명의 개인정보가 유출됐다. 28일 BGF리테일에 따르면, CU 점포 관리 앱 ‘CU스쿨’ 서버에 외부 침입이 발생, 점주 3만3122명과 점포 근무자 1만5317명, 교육 관리자 30명 등 4만8469명의 개인정보가 유출된 것으로 나타났다. 유출된 정보는 이름과 휴대전화번호, 회원번호, 점포명, 점포 주소 등이다. 일부 근무자는 근무 시작·종료일과 급여액 등도 노출된 것으로 파악됐다. 대부분 마스킹(비식별화)된 데이터이지만, 1690건의 경우 마스킹 처리되지 않은 정",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148285",
-      "date": "12.29.",
-      "datetime": "12.29. 02:03",
-      "rawDate": "2026-12-29T02:03:56+09:00",
-      "source": "보안뉴스",
-      "sourceGroup": "보안뉴스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
@@ -4081,23 +4098,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "bfb30957c146",
-      "title": "CU도 뚫렸다… 점주·직원 4.8만명 정보 유출",
-      "desc": "출퇴근 현황·급여 계산 앱 해킹 편의점 CU 점주와 점포 근무자 등 4만8000여명의 개인정보가 유출됐다. 이달 초 BGF리테일 고객센터에서 발생한 개인정보 유출 사고에 이어 추가 사고가 확인되면서 보안관리 체계에...",
-      "url": "https://www.sportsworldi.com/newsView/20261228512716",
-      "date": "12.28.",
-      "datetime": "12.28. 18:59",
-      "rawDate": "2026-12-28T18:59:00+09:00",
-      "source": "sportsworldi",
-      "sourceGroup": "sportsworldi",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "미측정"
     },
     {
       "id": "136cd2ca8bde",
