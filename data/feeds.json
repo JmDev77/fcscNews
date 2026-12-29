@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T05:27:47.990395+09:00",
+  "fetched_at": "2026-12-30T05:31:09.334349+09:00",
   "count": 500,
   "articles": [
     {
@@ -33,6 +33,40 @@
       "region": "국내",
       "tag": "해킹/침해",
       "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "160dc15b641c",
+      "title": "해킹 기업엔 호통치더니…대책 논의 외면한 野의 책임[기자의 눈]",
+      "desc": "대규모 사이버 침해사고 관련 현안 보고' 전체회의에 나타난 풍경이다. 이날 전체회의는 갈수록 심각해지는 해킹과 개인정보 유출 사고에 대해 정부의 사이버보안 및 개인정보 보호 대책의 실효성을 점검하고, 새로운...",
+      "url": "https://www.news1.kr/it-science/security-hacking/6402039",
+      "date": "12.30.",
+      "datetime": "12.30. 05:30",
+      "rawDate": "2026-12-30T05:30:00+09:00",
+      "source": "뉴스1",
+      "sourceGroup": "뉴스1",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "미지원"
+    },
+    {
+      "id": "0ce9d60fddec",
+      "title": "“옥수수 한 알에서 세계 평화의 꿈을”… 김순권 박사 회고록 『옥수수...",
+      "desc": "도서 정보 및 목차 도서명: 『옥수수 박사 김순권』 지은이: 김순권 / 펴낸이: 김성구 / 편집: 예술의 숲... 34 17년 만의 귀국 준비와 김 박사의 퇴직금을 탈취하자 제5장 다시 한국에서 꿈을 펼치다 5.1 종자...",
+      "url": "https://www.christiantoday.co.kr/news/379643",
+      "date": "12.30.",
+      "datetime": "12.30. 05:30",
+      "rawDate": "2026-12-30T05:30:00+09:00",
+      "source": "크리스천투데이",
+      "sourceGroup": "크리스천투데이",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
     },
@@ -8467,40 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "미측정"
-    },
-    {
-      "id": "d978d601f958",
-      "title": "[속보] 합격하면 1억…강남 유학원서 美 대입 시험 문제 유출하고 대리...",
-      "desc": "서울경찰청 사이버수사과는 지난 24일 서울 강남구의 유학원 원장과 브로커 등 3명을 업무방해 혐의 등으로 서울지방공소청에 구속 송치했다고 29일 밝혔다. 학생 16명과 학부모 6명, 학원 관계자 5명 등은 불구속...",
-      "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261229.99099009632",
-      "date": "12.29.",
-      "datetime": "12.29. 16:42",
-      "rawDate": "2026-12-29T16:42:00+09:00",
-      "source": "kookje",
-      "sourceGroup": "kookje",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "adaeb4485b56",
-      "title": "블랙스톤 “AI만 보지 말고 국방·ABF·생명과학도”…2027년 투자 키워...",
-      "desc": "투자 수요는 전통적인 국방 분야를 넘어 사이버 보안, 전자전, 자율 시스템, 공급망 보완, 방공 시스템, 주권형 AI 등으로 확대되고 있다. 자산기반금융(ABF)도 새로운 투자 기회로 꼽혔다. ABF는 실물 자산과 해당 자산에서...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=04454246645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "date": "12.29.",
-      "datetime": "12.29. 16:41",
-      "rawDate": "2026-12-29T16:41:00+09:00",
-      "source": "이데일리",
-      "sourceGroup": "이데일리",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
     }
   ]
 }
