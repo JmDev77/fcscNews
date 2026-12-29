@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T21:23:31.678720+09:00",
+  "fetched_at": "2026-12-29T21:31:18.709037+09:00",
   "count": 500,
   "articles": [
     {
@@ -596,6 +596,23 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "1c7953b6582d",
+      "title": "클로드가 스파이웨어?…클로드, 무단 개인정보 수집 논란",
+      "desc": "AI 개발자들과 보안 분석가들은 28일(현지시간) 사회관계망서비스(SNS) 엑스(X·옛 트위터) 등을 통해 클로드가 이용자의 키보드·마우스 조작 내역과 네트워크 정보 등 민감한 개인정보를 무단 수집했다고 비난했습니다....",
+      "url": "https://biz.sbs.co.kr/article_hub/20000355486?division=NAVER",
+      "date": "12.29.",
+      "datetime": "12.29. 21:30",
+      "rawDate": "2026-12-29T21:30:00+09:00",
+      "source": "SBS",
+      "sourceGroup": "SBS",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "AI 보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미지원"
     },
     {
       "id": "033bcc301f91",
@@ -7343,23 +7360,6 @@
       "region": "국내",
       "tag": "해킹/침해",
       "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "4b74bae6a695",
-      "title": "앤트로픽 클로드, 이용자 PC 보안정보 수집 논란",
-      "desc": "인공지능(AI) 기업 앤트로픽의 클로드(Claude)가 이용자 PC의 백신 작동 여부와 디스크 암호화 상태 등 보안... 기기 식별번호와 하드웨어 일련번호, PC 보안칩(TPM)의 공개키, 운영체제(OS) 버전, 백신과 디스크 암호화 상태...",
-      "url": "https://byline.network/?p=9004111222633722",
-      "date": "12.29.",
-      "datetime": "12.29. 15:48",
-      "rawDate": "2026-12-29T15:48:00+09:00",
-      "source": "바이라인네트워크",
-      "sourceGroup": "바이라인네트워크",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
     },
