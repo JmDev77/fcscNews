@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T02:31:12.225333+09:00",
+  "fetched_at": "2026-12-30T03:01:14.689111+09:00",
   "count": 500,
   "articles": [
     {
@@ -139,6 +139,40 @@
       "crawl": "지원"
     },
     {
+      "id": "0430edfc0490",
+      "title": "&quot;AI 해킹 심각, 범정부 대응기구 마련할 것&quot;",
+      "desc": "NHN클라우드, KT클라우드, 네이버클라우드, 카카오클라우드 등 국내 주요 클라우드 사업자에서 침해사고가 잇따르자 정부가 업계 보안책임자들을 소집해 긴급 보안점검에 나섰다. 정부가 추진 중인 범정부 사이버보안...",
+      "url": "https://www.mt.co.kr/tech/2026/12/30/2026122919380689111",
+      "date": "12.30.",
+      "datetime": "12.30. 03:00",
+      "rawDate": "2026-12-30T03:00:00+09:00",
+      "source": "머니투데이",
+      "sourceGroup": "머니투데이",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "f35f4b4c5f18",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "desc": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.\nThe post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "date": "12.30.",
+      "datetime": "12.30. 02:58",
+      "rawDate": "2026-12-30T02:58:28+09:00",
+      "source": "SecurityWeek",
+      "sourceGroup": "SecurityWeek",
+      "channel": "자체개발",
+      "region": "해외",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "en",
+      "crawl": "지원"
+    },
+    {
       "id": "ed658cad046d",
       "title": "이글루코퍼레이션, 창립 27년 만에 각자대표 체제 전환…김은중·이현서 선임",
       "desc": "이글루코퍼레이션이 창립 27년 만에 창업자 중심의 경영 체제에서 전문경영인 각자대표 체제로 전환한다.인공지능 기반 보안 운영·분석 플랫폼 기업 이글루코퍼레이션은 29일 이사회를 열고 김은중 사업총괄 부사장과 이현서 경영총괄 부사장을 2027년 1월 1일자로 각자대표에 선임하기로 의결했다고 밝혔다.창업자인 이득춘 대표는 내년 1월 1일자로 대표이사직에서 물러나 회장 겸 이사회 의장으로서 사내이사직을 유지한다.이번 경영 체제 개편은 글로벌 AI 기술 기업으로의 도약을 위해 사업 부문별 전문성과 경영 효율성을 높이는 데 초점을 맞췄다.",
@@ -165,6 +199,23 @@
       "rawDate": "2026-12-30T02:55:16+09:00",
       "source": "데일리시큐",
       "sourceGroup": "데일리시큐",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "9a4ab66b0e9a",
+      "title": "내년 세종 이전 금융위·방미통위 등 20개 기관 청사는 공실 임차",
+      "desc": "이전 기관별 전담팀을 꾸려 임차계약, 사무공간 설계·공사, 보안 시설 구축 등 단계별 현안에 대해 관계기관과 협의·조정하기로 했다. 이어 감사원 등 9개 기관(3860명)의 청사는 신축해 이전할 계획으로 내년부터...",
+      "url": "https://www.viva100.com/article/20261230500008",
+      "date": "12.30.",
+      "datetime": "12.30. 02:54",
+      "rawDate": "2026-12-30T02:54:00+09:00",
+      "source": "브릿지경제",
+      "sourceGroup": "브릿지경제",
       "channel": "자체개발",
       "region": "국내",
       "tag": "보안",
@@ -205,6 +256,23 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "3a2f47062936",
+      "title": "이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발",
+      "desc": "및 보안 관련 연산을 처리할 수 있도록 설계하고 있다. 특히 기존 합성곱 신경망(CNN) 중심의 AI 반도체와... 인코더, 보안 가속 장치 등 5가지 핵심 기능을 하나의 반도체에 통합하는 설계를 추진하고 있다. CPU는...",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50344",
+      "date": "12.30.",
+      "datetime": "12.30. 02:50",
+      "rawDate": "2026-12-30T02:50:00+09:00",
+      "source": "irobotnews",
+      "sourceGroup": "irobotnews",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "AI 보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "71def3783e0d",
@@ -527,23 +595,6 @@
       "tag": "AI 보안",
       "tagCls": "tag-blue",
       "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "fa49db782798",
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "desc": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.\n\n\"The attacker exploited a vulnerability involving an employee",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "date": "12.30.",
-      "datetime": "12.30. 01:11",
-      "rawDate": "2026-12-30T01:11:48+09:00",
-      "source": "TheHackerNews",
-      "sourceGroup": "TheHackerNews",
-      "channel": "자체개발",
-      "region": "해외",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "en",
       "crawl": "지원"
     },
     {
@@ -8450,57 +8501,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "8d133a6a7dd1",
-      "title": "해킹 신고 날 보안인증 연장한 정부…사후 점검도 손 놨다",
-      "desc": "NHN클라우드가 해킹 피해를 확인한 이튿날 정부 보안인증을 갱신하면서 인증 제도의 실효성이 도마 위에... 7월 갱신심사 받고 11월 해킹…12월 인증 연장 NHN클라우드는 올해 7월 ISMS-P 인증 갱신심사를 받고 이달 6일...",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=682671",
-      "date": "12.29.",
-      "datetime": "12.29. 16:02",
-      "rawDate": "2026-12-29T16:02:00+09:00",
-      "source": "블로터",
-      "sourceGroup": "블로터",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "11f35bd34d37",
-      "title": "'보안 월드컵 우승' 운운하더니... 토스증권, 997명 유출 9일간 몰랐다",
-      "desc": "논란 해킹도 아닌 외부 연결 오류? 첫 이상 접근 후 9일 넘게 탐지 못해 보안 투자 비중·인력, 겸직 CISO 체계... 정교한 해킹이 아니라 외부 설문에 잘못 연결된 정산 명단이 원인이었다. 첫 이상 접근 이후 9일 넘게 이를...",
-      "url": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61808",
-      "date": "12.29.",
-      "datetime": "12.29. 16:02",
-      "rawDate": "2026-12-29T16:02:00+09:00",
-      "source": "디지털포스트",
-      "sourceGroup": "디지털포스트",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "a6ca01ce0aa0",
-      "title": "[올해의 경영·경제 판결] 과도한 처분에 기업 발목…의사결정 골든타임...",
-      "desc": "이에 녹십자는 \"심리불속행 기각으로 기각할 수 없는 사건임에도 기각해 재판청구권과 재산권 등을 침해했... 카카오페이는 개인정보보호위원회의 과징금 처분에 불복해 낸 행정소송의 항소심 중이다. 네이버는 쇼핑...",
-      "url": "https://www.ajunews.com/view/20261229153004152",
-      "date": "12.29.",
-      "datetime": "12.29. 16:02",
-      "rawDate": "2026-12-29T16:02:00+09:00",
-      "source": "아주경제",
-      "sourceGroup": "아주경제",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "미지원"
     }
   ]
 }
