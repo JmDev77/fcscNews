@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T02:31:15.445429+09:00",
+  "fetched_at": "2026-12-31T03:01:29.972350+09:00",
   "count": 500,
   "articles": [
     {
@@ -85,6 +85,57 @@
       "tag": "해킹/침해",
       "tagCls": "tag-red",
       "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "109c68cc7ba0",
+      "title": "마이크로소프트 AI CEO &quot;내년은 인류와 AI 싸움…통제 상실 올 수도&quot;",
+      "desc": "그는 2027년 중 핵심 국가 인프라에 대한 사이버 공격과 데이터센터 내 심각한 AI 통제 상실 사고가 발생할 수 있다고 내다봤다. 그러면서 \"이러한 부분이 어둡다는 걸 알지만, 일부러 파멸론자가 되려는 게 아니다\"고...",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451992",
+      "date": "12.31.",
+      "datetime": "12.31. 02:58",
+      "rawDate": "2026-12-31T02:58:00+09:00",
+      "source": "연합인포맥스",
+      "sourceGroup": "연합인포맥스",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "3694d5086d66",
+      "title": "맘다니 뉴욕시장 &quot;새해 전야 타임스스퀘어 인파 10% 증가&quot;",
+      "desc": "특히 \"새해맞이 타임스스퀘어 볼 드롭 행사를 앞두고 뉴욕을 겨냥한 구체적이고 신빙성 있는 테러, 보안 위협은 확인되지 않았다\"고 밝혔습니다. 이어 \"뉴욕 경찰 수천 명이 맨해튼 미드타운 전역에 대거 배치될 것...",
+      "url": "https://www.ytn.co.kr/_ln/0104_202612310255132296",
+      "date": "12.31.",
+      "datetime": "12.31. 02:55",
+      "rawDate": "2026-12-31T02:55:00+09:00",
+      "source": "YTN",
+      "sourceGroup": "YTN",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "59f2aa42681d",
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "desc": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.\nThe post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek.",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "date": "12.31.",
+      "datetime": "12.31. 02:34",
+      "rawDate": "2026-12-31T02:34:33+09:00",
+      "source": "SecurityWeek",
+      "sourceGroup": "SecurityWeek",
+      "channel": "자체개발",
+      "region": "해외",
+      "tag": "취약점/CVE",
+      "tagCls": "tag-yellow",
+      "lang": "en",
       "crawl": "지원"
     },
     {
@@ -8450,57 +8501,6 @@
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "f35361597238",
-      "title": "“AI 진화가 北핵 자금줄로”… 北공작원, AI로 日기업 잠입·외화벌이",
-      "desc": "고도화된 인공지능(AI)이 위장 취업, 정보 탈취 등 범죄에 활용됐다. AI 진화가 북한 사이버 공작을 심화시켜 북핵 자금으로 이어지고 있다는 우려가 나온다. 니혼게이자이신문(닛케이)은 북한 정보기술(IT) 공작원으로...",
-      "url": "https://www.kmib.co.kr/article/20261230501364",
-      "date": "12.30.",
-      "datetime": "12.30. 16:08",
-      "rawDate": "2026-12-30T16:08:00+09:00",
-      "source": "kmib",
-      "sourceGroup": "kmib",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "8929a6e9dfee",
-      "title": "“해킹 징후 감지하고도 뚫렸다”…우리은행, 서비스 중단까지 무려 7시...",
-      "desc": "우리은행이 외부 해킹 시도를 사전에 감지하고도 개인정보 유출을 막지 못한 것으로 나타났다.... 그러나 약 12시간 뒤인 15일 오전 0시 53분 해킹 공격이 발생했다. 이후 불과 17분 만에 우리은행 직원과 제휴서비스...",
-      "url": "https://www.ddaily.co.kr/page/view/2026123015550483847",
-      "date": "12.30.",
-      "datetime": "12.30. 16:07",
-      "rawDate": "2026-12-30T16:07:00+09:00",
-      "source": "디지털데일리",
-      "sourceGroup": "디지털데일리",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "ec2dd6d01d40",
-      "title": "이달 코스피 하락에도…우주·신재생·로봇 ETF는 '산타 랠리'(종합)",
-      "desc": "한화·현대차그룹 ETF 상승률 '쑥'…AI·사이버보안 ETF 동반 강세 올해 마지막 달인 12월 국내 증시는... 유일 사이버보안 테마 ETF인 'TIGER 글로벌AI사이버보안'도 27.43% 뛰었다. 대신증권 이경민 연구원은 \"메모리...",
-      "url": "https://www.yna.co.kr/view/AKR20261230072351008?input=1195m",
-      "date": "12.30.",
-      "datetime": "12.30. 16:07",
-      "rawDate": "2026-12-30T16:07:00+09:00",
-      "source": "연합뉴스",
-      "sourceGroup": "연합뉴스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "불안정"
     }
   ]
 }
