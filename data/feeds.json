@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T01:31:13.147107+09:00",
+  "fetched_at": "2026-12-31T01:57:52.538925+09:00",
   "count": 500,
   "articles": [
     {
@@ -118,6 +118,40 @@
       "region": "국내",
       "tag": "해킹/침해",
       "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "67c94ebb01d8",
+      "title": "[아시아 특징주] CXMT 466% 폭등, 퍼머스는 좌초… 희비 엇갈린 2026 아시...",
+      "desc": "카자흐스탄 보안당국이 이 회사 수장과 국부펀드 수장을 함께 구금한 데 따른 것이다. 두 사람이 구금된 날은 KTZ가 300억 달러의 기업가치를 목표로 홍콩거래소에 최신 상장 서류를 제출한 날이기도 했다. ◆ WHI...",
+      "url": "https://www.newspim.com/news/view/20261231000016",
+      "date": "12.31.",
+      "datetime": "12.31. 01:43",
+      "rawDate": "2026-12-31T01:43:00+09:00",
+      "source": "뉴스핌",
+      "sourceGroup": "뉴스핌",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "0158d3e2bdb4",
+      "title": "테슬라, 3년 만에 연간 인도량 증가 전망…유럽이 회복 견인",
+      "desc": "완성하고 사이버캡 생산을 확대할 수 있을지에 주목하고 있다. 투자자들은 이러한 사업에서의 성과가... 테슬라는 지난주 운전대와 페달이 없는 2인승 사이버캡을 첫 외부 고객에게 인도했다. 이로 인해 사이버캡의 활용...",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682892",
+      "date": "12.31.",
+      "datetime": "12.31. 01:41",
+      "rawDate": "2026-12-31T01:41:00+09:00",
+      "source": "블로터",
+      "sourceGroup": "블로터",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
     },
@@ -8467,40 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
-    },
-    {
-      "id": "3d0378eafbea",
-      "title": "‘프론티어 AI’ 키운다…정부+민간 최소 9조2900억 투입",
-      "desc": "코딩과 수학, 과학 등의 데이터를 집중적으로 학습해 기존 기술로 풀기 어려웠던 난제를 해결하거나 사이버 위협 등에 대응할 수 있는 AI 모델을 개발하는 것이 목표다. 그동안 정부는 독자 AI 파운데이션 모델...",
-      "url": "https://www.newstree.kr/article/view/ntr202612300011",
-      "date": "12.30.",
-      "datetime": "12.30. 16:04",
-      "rawDate": "2026-12-30T16:04:00+09:00",
-      "source": "newstree",
-      "sourceGroup": "newstree",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미지원"
-    },
-    {
-      "id": "e0d697d7bf33",
-      "title": "돈·인력 부족한 중기…'보안 사각지대 해소' 지원",
-      "desc": "최근 인공지능(AI) 발달로 사이버 공격 수법이 정교해지고 개인정보 유출 사례가 이어지고 있다. 하지만... 장진엽 기보 이사는 \"인공지능 기술 발달로 사이버 위협이 정교해지면서 기업들이 개인정보 관리에 어려움을 겪고...",
-      "url": "https://www.newsis.com/view/NISX20261230_0003929837",
-      "date": "12.30.",
-      "datetime": "12.30. 16:04",
-      "rawDate": "2026-12-30T16:04:00+09:00",
-      "source": "뉴시스",
-      "sourceGroup": "뉴시스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "미지원"
     }
   ]
 }
