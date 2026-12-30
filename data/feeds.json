@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T02:01:30.350280+09:00",
+  "fetched_at": "2026-12-31T02:31:15.445429+09:00",
   "count": 500,
   "articles": [
     {
@@ -101,6 +101,40 @@
       "region": "국내",
       "tag": "해킹/침해",
       "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "2bafdb0bffdd",
+      "title": "인도중앙은행, 은행권에 24개 초과 AI 사이버 모의훈련 요구",
+      "desc": "두 번째 소식통은 인도중앙은행이 많은 은행, 특히 소규모 은행들이 기존 사이버 보안 지침을 완전히... 두 번째 소식통은 해당 시나리오들이 인도 사이버 보안 기관인 인도 컴퓨터 비상 대응팀과 재무부 고위 관계자들의...",
+      "url": "https://www.g-enews.com/view.php?ud=2026123022260942088c1ed9d56c_1",
+      "date": "12.31.",
+      "datetime": "12.31. 02:20",
+      "rawDate": "2026-12-31T02:20:00+09:00",
+      "source": "글로벌이코노믹",
+      "sourceGroup": "글로벌이코노믹",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "AI 보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "a4ff949e6c71",
+      "title": "비트코인·금 상관계수 14년 만에 최고 기록 후 약화",
+      "desc": "양자컴퓨터발 보안 우려에 독자적인 매도 압력이 비트코인 시장에 발생하며 두 자산의 가격 흐름이 다시... 코인베이스 분석진은 이달 초 비트코인과 금의 상관관계가 급격히 낮아진 배경으로 양자컴퓨터 관련 보안...",
+      "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311825",
+      "date": "12.31.",
+      "datetime": "12.31. 02:08",
+      "rawDate": "2026-12-31T02:08:00+09:00",
+      "source": "경향게임스",
+      "sourceGroup": "경향게임스",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "지원"
     },
@@ -8467,40 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "불안정"
-    },
-    {
-      "id": "af9aa01f6976",
-      "title": "페북에 ‘쌍방울 그룹이 선관위 서버 관리’ 지라시 올린 이수정, 항소...",
-      "desc": "그러면서 “이 글만으론 A사가 쌍방울 그룹의 대북송금에 연루됐다거나 A사가 선관위 서버 관리를 허술하게 해 북한 등에 의한 외부 해킹에 노출시켰다는 등 구체적인 사실을 적시했다고 보긴 어렵다”고 했다. 항소심...",
-      "url": "https://www.chosun.com/national/court_law/2026/12/30/HJD5OMHGMJHJBEA57T6EWDWLL4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-      "date": "12.30.",
-      "datetime": "12.30. 16:06",
-      "rawDate": "2026-12-30T16:06:00+09:00",
-      "source": "조선일보",
-      "sourceGroup": "조선일보",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "39365f9edb8c",
-      "title": "젠슨 황 다음은…샘올트먼·머스크·저커버그 줄줄이 청문회로",
-      "desc": "AI 안전 보장에는 첨단 AI 모델의 사전 심사, 위험 모델 중단·폐기, AI에 따른 군사적·사이버상 안보 위협... 민주당의 이 같은 움직임은 AI 기술 발전에 따른 일자리 감소와 데이터센터의 에너지 소비 증가, 사이버 보안...",
-      "url": "https://www.sedaily.com/article/20132703?ref=naver",
-      "date": "12.30.",
-      "datetime": "12.30. 16:06",
-      "rawDate": "2026-12-30T16:06:00+09:00",
-      "source": "서울경제",
-      "sourceGroup": "서울경제",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
     }
   ]
 }
