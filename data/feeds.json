@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T02:31:09.518279+09:00",
+  "fetched_at": "2027-01-01T03:01:19.337689+09:00",
   "count": 500,
   "articles": [
     {
@@ -69,6 +69,23 @@
       "tagCls": "tag-orange",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "a17ddfebf315",
+      "title": "네덜란드 은행들도 해킹 우려에 비상…서비스 제한 잇따라",
+      "desc": "중앙은행 \"은행권, AI발 사이버 보안사고 급증 직면\" 경고 현윤경 특파원 = 전 세계 금융권 전반에서 사이버 보안 우려가 커지고 있는 와중에 네덜란드 은행들이 해킹 등 사이버 보안 사고 우려에 잇따라 서비스 제한에...",
+      "url": "https://www.yna.co.kr/view/AKR20270101004300098?input=1195m",
+      "date": "1.1.",
+      "datetime": "1.1. 02:57",
+      "rawDate": "2027-01-01T02:57:00+09:00",
+      "source": "연합뉴스",
+      "sourceGroup": "연합뉴스",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "불안정"
     },
     {
       "id": "6b536eac8435",
@@ -8481,23 +8498,6 @@
       "channel": "자체개발",
       "region": "국내",
       "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
-      "id": "107d493fc092",
-      "title": "카카오 '하츠' AI 송금 열었지만…AI 직접 이체 실증은 내년 하반기부터",
-      "desc": "금융보안원이 제시한 실증 시기는 2027년 하반기인데, AI가 이체를 직접 지시할 근거인 '지급지시업'도 아직 법에 없다는 것이다. 하츠는 지난 29일 비공개 베타테스트에 들어갔다. 2027년 3월 1일 인적분할로 출범하는...",
-      "url": "https://www.greened.kr/news/articleView.html?idxno=359175",
-      "date": "12.31.",
-      "datetime": "12.31. 14:48",
-      "rawDate": "2026-12-31T14:48:00+09:00",
-      "source": "greened",
-      "sourceGroup": "greened",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "미측정"
