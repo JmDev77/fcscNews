@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T02:01:15.452469+09:00",
+  "fetched_at": "2027-01-01T02:31:09.518279+09:00",
   "count": 500,
   "articles": [
     {
@@ -69,6 +69,57 @@
       "tagCls": "tag-orange",
       "lang": "ko",
       "crawl": "지원"
+    },
+    {
+      "id": "6b536eac8435",
+      "title": "&lt;신년사&gt; 허태정 대전시장",
+      "desc": "온라인 판로지원과 상권분석 서비스, 보안관리 체계 강화 등 시민의 생활 경제 플랫폼으로 진화해 나가겠습니다. 더불어, 에너지 안심 바우처, 경영 안정 자금 지원 강화와...",
+      "url": "http://www.breaknews.com/1266140",
+      "date": "1.1.",
+      "datetime": "1.1. 02:26",
+      "rawDate": "2027-01-01T02:26:00+09:00",
+      "source": "브레이크뉴스",
+      "sourceGroup": "브레이크뉴스",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "50037116a7a5",
+      "title": "美 중부사령부, 이란 중앙은행 관련 4억7,500만달러 가상자산…테러 피...",
+      "desc": "지급이 끝까지 이뤄졌는지와 항소 결과는 법원 기록과 연방보안관 처분 내역이 더 나와야 가려질 전망이다. 가상자산은 하루에도 크게 출렁이므로 이번 소식만으로 매매를 결정하기는 이르다.",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=856625",
+      "date": "1.1.",
+      "datetime": "1.1. 02:16",
+      "rawDate": "2027-01-01T02:16:00+09:00",
+      "source": "제민일보",
+      "sourceGroup": "제민일보",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "정책/제도",
+      "tagCls": "tag-green",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "c50b43630d79",
+      "title": "[신년사] 허태정 대전시장 &quot;지역의 성장이 시민의 풍요로 이어져야&quot;",
+      "desc": "온라인 판로지원과 상권분석 서비스, 보안관리 체계 강화 등 시민의 생활 경제 플랫폼으로 진화해 나가겠습니다. 더불어, 에너지 안심 바우처, 경영 안정 자금 지원 강화와 AI 매장비서를 통해 소상공인의 경영 부담을...",
+      "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458721",
+      "date": "1.1.",
+      "datetime": "1.1. 02:04",
+      "rawDate": "2027-01-01T02:04:00+09:00",
+      "source": "goodmorningcc",
+      "sourceGroup": "goodmorningcc",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "AI 보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미측정"
     },
     {
       "id": "eb7c70e48cd6",
@@ -8450,57 +8501,6 @@
       "tagCls": "tag-blue",
       "lang": "ko",
       "crawl": "미측정"
-    },
-    {
-      "id": "47fda004561c",
-      "title": "너보스·코스모스 '신바람'…블록체인 연결 인프라에 돈 몰렸다",
-      "desc": "이용자가 특정 체인에 갇히지 않고 여러 네트워크의 서비스를 활용하려면 자산 이동과 데이터 전달, 보안... 그러나 파생상품 시장은 가격 변동과 청산 위험이 큰 만큼 플랫폼의 보안과 유동성 관리 능력이 중요하다....",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519703",
-      "date": "12.31.",
-      "datetime": "12.31. 14:48",
-      "rawDate": "2026-12-31T14:48:00+09:00",
-      "source": "핀포인트뉴스",
-      "sourceGroup": "핀포인트뉴스",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "c4ec59bce5ce",
-      "title": "이탈리아 금융권 IT 위탁사 해킹…금융사 약 30곳 영향 추정, 전 고객 신분증 정보도 노출 우려",
-      "desc": "이탈리아 금융회사들이 공동으로 이용하는 IT 서비스 업체 엑스체인징 이탈리아에서 고객 개인정보가 담긴 파일이 무단 복사됐다. 증권사 삭소 SIM(Saxo SIM)이 확인한 침입 기간은 9월 30일부터 10월 2일까지다. 이 사건의 영향이 금융사 약 30곳에 이를 것으로 보고 있다.삭소 SIM의 12월 21일 공지에 따르면, 공격자가 접근한 곳은 감독당국 보고 업무를 위탁받은 엑스체인징의 문서 교환 시스템이었다. 복사된 파일에는 일부 현 고객과 전 고객의 이름, 납세자 식별번호, 생년월일, 거주지 주소, 신분증 종류와 번호가 포함됐을",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210621",
-      "date": "12.31.",
-      "datetime": "12.31. 14:47",
-      "rawDate": "2026-12-31T14:47:24+09:00",
-      "source": "데일리시큐",
-      "sourceGroup": "데일리시큐",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "c12a99d18129",
-      "title": "홍콩 산다던 개발자, 알고 보니 北 공작원? 日 기업 파고든 AI 위장 취업",
-      "desc": "북한의 사이버 공작이 한층 정교해지고 있다는 분석이 나온다. 30일 일본 니혼게이자이신문(닛케이)은 북한... 북한의 사이버 활동을 추적하는 한 화이트해커는 닛케이에 \"둘은 동일 인물이고 북한 공작원일 가능성이...",
-      "url": "https://view.asiae.co.kr/article/2026123114424611117",
-      "date": "12.31.",
-      "datetime": "12.31. 14:46",
-      "rawDate": "2026-12-31T14:46:00+09:00",
-      "source": "아시아경제",
-      "sourceGroup": "아시아경제",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
     }
   ]
 }
