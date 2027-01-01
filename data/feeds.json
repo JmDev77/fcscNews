@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T03:01:16.168960+09:00",
+  "fetched_at": "2027-01-02T03:08:54.757569+09:00",
   "count": 500,
   "articles": [
     {
@@ -32,6 +32,23 @@
       "channel": "자체개발",
       "region": "국내",
       "tag": "랜섬웨어",
+      "tagCls": "tag-red",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "b0b4987f43db",
+      "title": "美 상반기 금리 세 차례 인상론…첫 고비는 8일 고용지표",
+      "desc": "로이터에 따르면 사이버 공격으로 미국 18개 주 안팎에서 실업수당 신청 접수나 처리가 중단되거나 제한됐다. 미시시피주는 6주 연속 신규 신청이 한 건도 없는 것으로 보고됐다. 미국 투자은행 제프리스는 “통계...",
+      "url": "https://www.g-enews.com/view.php?ud=2027010123265524939a1f309431_1",
+      "date": "1.2.",
+      "datetime": "1.2. 03:02",
+      "rawDate": "2027-01-02T03:02:00+09:00",
+      "source": "글로벌이코노믹",
+      "sourceGroup": "글로벌이코노믹",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
       "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
@@ -8478,23 +8495,6 @@
       "rawDate": "2027-01-01T07:00:00+09:00",
       "source": "the-today",
       "sourceGroup": "the-today",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "189edcb098c5",
-      "title": "임직원 급여·계좌번호까지 털렸다…KFC코리아·hy, 대규모 개인정보 유...",
-      "desc": "두 회사 모두 구체적인 해킹 경로와 공격 주체 등에 대해서는 관계기관 조사 결과를 지켜봐야 한다는 입장이다. 다만 급여·계좌번호, 근로계약 정보 등 민감한 정보가 대거 포함된 만큼, 피해자들의 금융사기·사칭 범죄...",
-      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70610",
-      "date": "1.1.",
-      "datetime": "1.1. 07:00",
-      "rawDate": "2027-01-01T07:00:00+09:00",
-      "source": "newsroad",
-      "sourceGroup": "newsroad",
       "channel": "자체개발",
       "region": "국내",
       "tag": "해킹/침해",
