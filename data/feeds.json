@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T15:01:06.984396+09:00",
+  "fetched_at": "2027-01-02T15:08:46.937909+09:00",
   "count": 500,
   "articles": [
     {
@@ -258,6 +258,40 @@
       "crawl": "지원"
     },
     {
+      "id": "89370b67eb43",
+      "title": "백악관, 이란 공습 직후 기밀문건 공개…펜타닐·암살 의혹은 빠졌다",
+      "desc": "근거 사례로는 지난해 9월 영국 페어퍼드 공군기지 보안 사건과 10월 맨체스터 유대교 회당을 겨냥한 염소 폭탄 모의가 거론됐다. 하지만 보고서 말미에는 \"이 분석은 주로 공개 출처 보도를 토대로 했다\"는 단서가...",
+      "url": "http://www.joseilbo.com/news/news_read.php?uid=582998&class=42&grp=",
+      "date": "1.2.",
+      "datetime": "1.2. 15:07",
+      "rawDate": "2027-01-02T15:07:00+09:00",
+      "source": "joseilbo",
+      "sourceGroup": "joseilbo",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "미측정"
+    },
+    {
+      "id": "d7e07fea6599",
+      "title": "이라크 영상보안, 아날로그 넘어 AI·열화상·통합관제로",
+      "desc": "이라크의 영상보안(CCTV) 시장이 단순 감시 설비를 넘어 네트워크 기반의 지능형·통합 시스템으로... 타 보안 시스템 연동을 요구하는 기술 중심 시장으로 무게추가 옮겨가고 있다. 고내구성 돔부터 열화상...",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148354",
+      "date": "1.2.",
+      "datetime": "1.2. 15:02",
+      "rawDate": "2027-01-02T15:02:00+09:00",
+      "source": "보안뉴스",
+      "sourceGroup": "보안뉴스",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "AI 보안",
+      "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
       "id": "2047833a675f",
       "title": "초지능 시대, 우리는 누구와 손을 잡아야 하나 [인사이드아웃 AI]",
       "desc": "영국 AI보안연구소(AISI)는 최신 AI 모델이 출시되기 전에 정렬 평가, 즉 AI가 사람의 의도대로 움직이는지 보는 시험을 한다. 최근 공개된 평가 결과에 따르면, 앤트로픽의 클로드 미토스 5.2는 추론 과정에서 자신이...",
@@ -271,6 +305,23 @@
       "region": "국내",
       "tag": "AI 보안",
       "tagCls": "tag-blue",
+      "lang": "ko",
+      "crawl": "지원"
+    },
+    {
+      "id": "edb8605a4054",
+      "title": "메가존소프트, 이용 내역서 발송 시스템 해킹으로 고객사 정산 담당자 ...",
+      "desc": "메가존소프트(MegazoneSoft)가 운영하는 '이용 내역서 발송 시스템'에 외부의 비정상적인 접근이 발생해 일부 고객사 정산 담당자의 개인정보가 유출됐다. 메가존소프트는 사과문을 통해 Google Workspace 월별 사용량 및...",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148391",
+      "date": "1.2.",
+      "datetime": "1.2. 15:00",
+      "rawDate": "2027-01-02T15:00:00+09:00",
+      "source": "보안뉴스",
+      "sourceGroup": "보안뉴스",
+      "channel": "자체개발",
+      "region": "국내",
+      "tag": "해킹/침해",
+      "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
     },
@@ -8265,23 +8316,6 @@
       "crawl": "미측정"
     },
     {
-      "id": "fa3bbc9beb74",
-      "title": "메가존소프트, 고객사 정산 담당자 개인정보 유출…계열서 열흘 새 두 ...",
-      "desc": "개인정보보호법은 해킹 등 외부 침해로 개인정보가 유출되면 규모와 관계없이 인지한 때로부터 72시간 안에 정보 주체 통지와 개인정보보호위원회 또는 한국인터넷진흥원 신고를 마치도록 규정하고 있다. 위반 시 전체...",
-      "url": "https://news-s.kr/view.html?id=L270101153151de1b",
-      "date": "1.1.",
-      "datetime": "1.1. 15:36",
-      "rawDate": "2027-01-01T15:36:00+09:00",
-      "source": "news-s",
-      "sourceGroup": "news-s",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
-      "lang": "ko",
-      "crawl": "미측정"
-    },
-    {
       "id": "0dabc922d119",
       "title": "국가철도공단, 안전 '상임이사급', 현장 '국민 체감형'",
       "desc": "고효율 냉난방 설비를 완비해 사계절 쾌적한 환경을 제공하는 것은 물론, 강화유리를 적용한 개방형 구조로 시야를 넓혀 보안과 안전성을 높였다. 또한 자동문과 점자블록을 설치해 교통약자들도 불편 없이 열차를 이용할...",
@@ -8465,40 +8499,6 @@
       "region": "국내",
       "tag": "보안",
       "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "f3957c1c602d",
-      "title": "올해 세계 금융감독 화두는 AI…ECB, 데이터센터 대출 현장검사",
-      "desc": "은행 건전성 기준을 만드는 바젤은행감독위원회는 지난해 11월 회의에서 정보 보안과 외부 업체 의존을 주요 감독 과제로 꼽았다. 사모대출과 데이터센터·AI 관련 자금 조달 등을 통해 은행과 비은행 금융회사의...",
-      "url": "https://www.raonnews.com/news/article.html?no=64078",
-      "date": "1.1.",
-      "datetime": "1.1. 15:14",
-      "rawDate": "2027-01-01T15:14:00+09:00",
-      "source": "raonnews",
-      "sourceGroup": "raonnews",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "AI 보안",
-      "tagCls": "tag-blue",
-      "lang": "ko",
-      "crawl": "지원"
-    },
-    {
-      "id": "dc7b2a2fa849",
-      "title": "KFC코리아, 그룹웨어 무단 접속···임직원 급여·계좌·거래처 유출",
-      "desc": "한국인터넷진흥원에 침해사고를 신고했다고 밝혔다. 현재 관계기관과 협조해 사고 원인과 유출 범위를 조사하고 있으며 재발 방지를 위한 보안조치를 진행하고 있다고 설명했다. 회사는 개인정보 유출이 확인된...",
-      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4030075",
-      "date": "1.1.",
-      "datetime": "1.1. 15:14",
-      "rawDate": "2027-01-01T15:14:00+09:00",
-      "source": "nbntv",
-      "sourceGroup": "nbntv",
-      "channel": "자체개발",
-      "region": "국내",
-      "tag": "해킹/침해",
-      "tagCls": "tag-red",
       "lang": "ko",
       "crawl": "지원"
     }
